@@ -3,6 +3,7 @@
 import { useState, useCallback, useMemo, useEffect, useRef } from 'react'
 import Fuse from 'fuse.js'
 import { useLocalStorageValue } from '@react-hookz/web'
+import { addAnswer } from '@/football/progress.mjs'
 import mapboxgl from 'mapbox-gl'
 import { coordEach } from '@turf/meta'
 import 'mapbox-gl/dist/mapbox-gl.css'
@@ -503,14 +504,9 @@ export default function GamePage({
               fuse={fuse}
               found={found}
               setFound={
-                custom?.tierOption
-                  ? (ids) => {
-                      // Keep answers from hidden tiers when adding a new club.
-                      setFound([
-                        ...ids,
-                        ...(localFound || []).filter((id) => !idMap.has(id)),
-                      ])
-                    }
+                custom && STORAGE_KEY
+                  ? ([id]) =>
+                      setFound(addAnswer(STORAGE_KEY, id, localFound ?? []))
                   : setFound
               }
               setIsNewPlayer={setIsNewPlayer}

@@ -12,5 +12,4 @@ Türkiye uses FotMob’s [Süper Lig](https://www.fotmob.com/leagues/71/table/su
 
 The playable map uses [OpenFreeMap Positron](https://openfreemap.org/quick_start/) through MapLibre GL JS with symbol layers hidden. The local map stays visible while vector tiles load or when WebGL is unavailable. Country previews and this fallback use public-domain [Natural Earth](https://www.naturalearthdata.com/) 1:50m countries, regional boundaries and rivers, projected at 100 units per degree longitude and 155 per degree latitude, from 30°W to 50°E and 18°N to 70°N.
 
-For a new season update league membership, add missing 128px WebP crests to `public/crests` using the club ID, and change the season in the home page and storage key. Keep IDs stable across seasons.
-
+For a new season update league membership, add missing 128px WebP crests to `public/crests` using the club ID, and update the displayed season. Keep country slugs, club IDs, the deployment origin and the original save keys stable across releases. Never recycle an ID. Progress is saved locally per browser and country. Clearing site data or switching browser profiles removes access to those saves.

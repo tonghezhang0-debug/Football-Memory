@@ -3,7 +3,7 @@ export type Country = keyof typeof data
 export type Club = (typeof data.england.clubs)[number] & { aliases?: string[] }
 export const countries = Object.keys(data) as Country[]
 export const colors = ['#783acf', '#ed4659', '#008b75', '#ed9714']
-export const saveKey = (country: Country) => 'football:2026-27:' + country
+export { saveKey } from './progress.mjs'
 export const crest = (id: number) => '/crests/' + id + '.webp'
 export function normalize(name: string) {
   return name
