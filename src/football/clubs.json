@@ -1,0 +1,4778 @@
+{
+  "england": {
+    "name": "England",
+    "leagues": [
+      "Premier League",
+      "Championship",
+      "League One",
+      "League Two"
+    ],
+    "clubs": [
+      {
+        "name": "AFC Bournemouth",
+        "id": 349,
+        "league": 0,
+        "lat": 50.735,
+        "lon": -1.838
+      },
+      {
+        "name": "Arsenal",
+        "id": 359,
+        "league": 0,
+        "lat": 51.555,
+        "lon": -0.108
+      },
+      {
+        "name": "Aston Villa",
+        "id": 362,
+        "league": 0,
+        "lat": 52.509,
+        "lon": -1.885
+      },
+      {
+        "name": "Brentford",
+        "id": 337,
+        "league": 0,
+        "lat": 51.49,
+        "lon": -0.288
+      },
+      {
+        "name": "Brighton & Hove Albion",
+        "id": 331,
+        "league": 0,
+        "lat": 50.862,
+        "lon": -0.083
+      },
+      {
+        "name": "Chelsea",
+        "id": 363,
+        "league": 0,
+        "lat": 51.481,
+        "lon": -0.191
+      },
+      {
+        "name": "Coventry City",
+        "id": 388,
+        "league": 0,
+        "lat": 52.448,
+        "lon": -1.495
+      },
+      {
+        "name": "Crystal Palace",
+        "id": 384,
+        "league": 0,
+        "lat": 51.398,
+        "lon": -0.085
+      },
+      {
+        "name": "Everton",
+        "id": 368,
+        "league": 0,
+        "lat": 53.425,
+        "lon": -3.003
+      },
+      {
+        "name": "Fulham",
+        "id": 370,
+        "league": 0,
+        "lat": 51.475,
+        "lon": -0.222
+      },
+      {
+        "name": "Hull City",
+        "id": 306,
+        "league": 0,
+        "lat": 53.746,
+        "lon": -0.368
+      },
+      {
+        "name": "Ipswich Town",
+        "id": 373,
+        "league": 0,
+        "lat": 52.055,
+        "lon": 1.145
+      },
+      {
+        "name": "Leeds United",
+        "id": 357,
+        "league": 0,
+        "lat": 53.778,
+        "lon": -1.572
+      },
+      {
+        "name": "Liverpool",
+        "id": 364,
+        "league": 0,
+        "lat": 53.431,
+        "lon": -2.961
+      },
+      {
+        "name": "Manchester City",
+        "id": 382,
+        "league": 0,
+        "lat": 53.483,
+        "lon": -2.2
+      },
+      {
+        "name": "Manchester United",
+        "id": 360,
+        "league": 0,
+        "lat": 53.463,
+        "lon": -2.291
+      },
+      {
+        "name": "Newcastle United",
+        "id": 361,
+        "league": 0,
+        "lat": 54.975,
+        "lon": -1.621
+      },
+      {
+        "name": "Nottingham Forest",
+        "id": 393,
+        "league": 0,
+        "lat": 52.94,
+        "lon": -1.132
+      },
+      {
+        "name": "Sunderland",
+        "id": 366,
+        "league": 0,
+        "lat": 54.915,
+        "lon": -1.388
+      },
+      {
+        "name": "Tottenham Hotspur",
+        "id": 367,
+        "league": 0,
+        "lat": 51.604,
+        "lon": -0.067
+      },
+      {
+        "name": "Birmingham City",
+        "id": 392,
+        "league": 1,
+        "lat": 52.475,
+        "lon": -1.868
+      },
+      {
+        "name": "Blackburn Rovers",
+        "id": 365,
+        "league": 1,
+        "lat": 53.729,
+        "lon": -2.489
+      },
+      {
+        "name": "Bolton Wanderers",
+        "id": 358,
+        "league": 1,
+        "lat": 53.58,
+        "lon": -2.536
+      },
+      {
+        "name": "Bristol City",
+        "id": 333,
+        "league": 1,
+        "lat": 51.44,
+        "lon": -2.62
+      },
+      {
+        "name": "Burnley",
+        "id": 379,
+        "league": 1,
+        "lat": 53.789,
+        "lon": -2.231
+      },
+      {
+        "name": "Cardiff City",
+        "id": 347,
+        "league": 1,
+        "lat": 51.473,
+        "lon": -3.203
+      },
+      {
+        "name": "Charlton Athletic",
+        "id": 372,
+        "league": 1,
+        "lat": 51.486,
+        "lon": 0.036
+      },
+      {
+        "name": "Derby County",
+        "id": 374,
+        "league": 1,
+        "lat": 52.915,
+        "lon": -1.447
+      },
+      {
+        "name": "Lincoln City",
+        "id": 314,
+        "league": 1,
+        "lat": 53.218,
+        "lon": -0.54
+      },
+      {
+        "name": "Middlesbrough",
+        "id": 369,
+        "league": 1,
+        "lat": 54.578,
+        "lon": -1.217
+      },
+      {
+        "name": "Millwall",
+        "id": 391,
+        "league": 1,
+        "lat": 51.486,
+        "lon": -0.051
+      },
+      {
+        "name": "Norwich City",
+        "id": 381,
+        "league": 1,
+        "lat": 52.622,
+        "lon": 1.31
+      },
+      {
+        "name": "Portsmouth",
+        "id": 385,
+        "league": 1,
+        "lat": 50.796,
+        "lon": -1.064
+      },
+      {
+        "name": "Preston North End",
+        "id": 394,
+        "league": 1,
+        "lat": 53.772,
+        "lon": -2.688
+      },
+      {
+        "name": "Queens Park Rangers",
+        "id": 334,
+        "league": 1,
+        "lat": 51.51,
+        "lon": -0.232
+      },
+      {
+        "name": "Sheffield United",
+        "id": 398,
+        "league": 1,
+        "lat": 53.37,
+        "lon": -1.47
+      },
+      {
+        "name": "Southampton",
+        "id": 376,
+        "league": 1,
+        "lat": 50.906,
+        "lon": -1.391
+      },
+      {
+        "name": "Stoke City",
+        "id": 336,
+        "league": 1,
+        "lat": 52.988,
+        "lon": -2.175
+      },
+      {
+        "name": "Swansea City",
+        "id": 318,
+        "league": 1,
+        "lat": 51.642,
+        "lon": -3.935
+      },
+      {
+        "name": "Watford",
+        "id": 395,
+        "league": 1,
+        "lat": 51.65,
+        "lon": -0.401
+      },
+      {
+        "name": "West Bromwich Albion",
+        "id": 383,
+        "league": 1,
+        "lat": 52.509,
+        "lon": -1.963
+      },
+      {
+        "name": "West Ham United",
+        "id": 371,
+        "league": 1,
+        "lat": 51.538,
+        "lon": -0.017
+      },
+      {
+        "name": "Wolverhampton Wanderers",
+        "id": 380,
+        "league": 1,
+        "lat": 52.591,
+        "lon": -2.13
+      },
+      {
+        "name": "Wrexham",
+        "id": 352,
+        "league": 1,
+        "lat": 53.051,
+        "lon": -3.003
+      },
+      {
+        "name": "AFC Wimbledon",
+        "id": 3802,
+        "league": 2,
+        "lat": 51.431,
+        "lon": -0.187
+      },
+      {
+        "name": "Barnsley",
+        "id": 397,
+        "league": 2,
+        "lat": 53.552,
+        "lon": -1.468
+      },
+      {
+        "name": "Blackpool",
+        "id": 346,
+        "league": 2,
+        "lat": 53.805,
+        "lon": -3.049
+      },
+      {
+        "name": "Bradford City",
+        "id": 387,
+        "league": 2,
+        "lat": 53.804,
+        "lon": -1.76
+      },
+      {
+        "name": "Bromley",
+        "id": 3129,
+        "league": 2,
+        "lat": 51.39,
+        "lon": 0.021
+      },
+      {
+        "name": "Burton Albion",
+        "id": 2567,
+        "league": 2,
+        "lat": 52.821,
+        "lon": -1.627
+      },
+      {
+        "name": "Cambridge United",
+        "id": 351,
+        "league": 2,
+        "lat": 52.212,
+        "lon": 0.154
+      },
+      {
+        "name": "Doncaster Rovers",
+        "id": 279,
+        "league": 2,
+        "lat": 53.51,
+        "lon": -1.114
+      },
+      {
+        "name": "Huddersfield Town",
+        "id": 335,
+        "league": 2,
+        "lat": 53.654,
+        "lon": -1.768
+      },
+      {
+        "name": "Leicester City",
+        "id": 375,
+        "league": 2,
+        "lat": 52.62,
+        "lon": -1.142
+      },
+      {
+        "name": "Leyton Orient",
+        "id": 309,
+        "league": 2,
+        "lat": 51.56,
+        "lon": -0.013
+      },
+      {
+        "name": "Luton Town",
+        "id": 301,
+        "league": 2,
+        "lat": 51.884,
+        "lon": -0.431
+      },
+      {
+        "name": "Mansfield Town",
+        "id": 304,
+        "league": 2,
+        "lat": 53.14,
+        "lon": -1.2
+      },
+      {
+        "name": "Milton Keynes Dons",
+        "id": 390,
+        "league": 2,
+        "lat": 52.01,
+        "lon": -0.734
+      },
+      {
+        "name": "Notts County",
+        "id": 340,
+        "league": 2,
+        "lat": 52.942,
+        "lon": -1.137
+      },
+      {
+        "name": "Oxford United",
+        "id": 311,
+        "league": 2,
+        "lat": 51.716,
+        "lon": -1.208
+      },
+      {
+        "name": "Peterborough United",
+        "id": 342,
+        "league": 2,
+        "lat": 52.564,
+        "lon": -0.24
+      },
+      {
+        "name": "Plymouth Argyle",
+        "id": 307,
+        "league": 2,
+        "lat": 50.388,
+        "lon": -4.151
+      },
+      {
+        "name": "Reading",
+        "id": 338,
+        "league": 2,
+        "lat": 51.422,
+        "lon": -0.983
+      },
+      {
+        "name": "Sheffield Wednesday",
+        "id": 399,
+        "league": 2,
+        "lat": 53.411,
+        "lon": -1.501
+      },
+      {
+        "name": "Stevenage",
+        "id": 285,
+        "league": 2,
+        "lat": 51.89,
+        "lon": -0.193
+      },
+      {
+        "name": "Stockport County",
+        "id": 400,
+        "league": 2,
+        "lat": 53.4,
+        "lon": -2.166
+      },
+      {
+        "name": "Wigan Athletic",
+        "id": 350,
+        "league": 2,
+        "lat": 53.548,
+        "lon": -2.654
+      },
+      {
+        "name": "Wycombe Wanderers",
+        "id": 344,
+        "league": 2,
+        "lat": 51.63,
+        "lon": -0.8
+      },
+      {
+        "name": "Accrington Stanley",
+        "id": 2731,
+        "league": 3,
+        "lat": 53.765,
+        "lon": -2.356
+      },
+      {
+        "name": "Barnet",
+        "id": 280,
+        "league": 3,
+        "lat": 51.602,
+        "lon": -0.291
+      },
+      {
+        "name": "Bristol Rovers",
+        "id": 308,
+        "league": 3,
+        "lat": 51.486,
+        "lon": -2.583
+      },
+      {
+        "name": "Cheltenham Town",
+        "id": 320,
+        "league": 3,
+        "lat": 51.907,
+        "lon": -2.06
+      },
+      {
+        "name": "Chesterfield",
+        "id": 343,
+        "league": 3,
+        "lat": 53.253,
+        "lon": -1.426
+      },
+      {
+        "name": "Colchester United",
+        "id": 339,
+        "league": 3,
+        "lat": 51.924,
+        "lon": 0.898
+      },
+      {
+        "name": "Crawley Town",
+        "id": 2594,
+        "league": 3,
+        "lat": 51.1,
+        "lon": -0.195
+      },
+      {
+        "name": "Crewe Alexandra",
+        "id": 396,
+        "league": 3,
+        "lat": 53.087,
+        "lon": -2.436
+      },
+      {
+        "name": "Exeter City",
+        "id": 324,
+        "league": 3,
+        "lat": 50.73,
+        "lon": -3.52
+      },
+      {
+        "name": "Fleetwood Town",
+        "id": 3891,
+        "league": 3,
+        "lat": 53.916,
+        "lon": -3.024
+      },
+      {
+        "name": "Gillingham",
+        "id": 389,
+        "league": 3,
+        "lat": 51.384,
+        "lon": 0.56
+      },
+      {
+        "name": "Grimsby Town",
+        "id": 386,
+        "league": 3,
+        "lat": 53.571,
+        "lon": -0.046
+      },
+      {
+        "name": "Newport County",
+        "id": 635,
+        "league": 3,
+        "lat": 51.588,
+        "lon": -2.99
+      },
+      {
+        "name": "Northampton Town",
+        "id": 353,
+        "league": 3,
+        "lat": 52.236,
+        "lon": -0.933
+      },
+      {
+        "name": "Oldham Athletic",
+        "id": 332,
+        "league": 3,
+        "lat": 53.555,
+        "lon": -2.128
+      },
+      {
+        "name": "Port Vale",
+        "id": 348,
+        "league": 3,
+        "lat": 53.05,
+        "lon": -2.192
+      },
+      {
+        "name": "Rochdale",
+        "id": 303,
+        "league": 3,
+        "lat": 53.62,
+        "lon": -2.18
+      },
+      {
+        "name": "Rotherham United",
+        "id": 402,
+        "league": 3,
+        "lat": 53.427,
+        "lon": -1.36
+      },
+      {
+        "name": "Salford City",
+        "id": 4703,
+        "league": 3,
+        "lat": 53.514,
+        "lon": -2.277
+      },
+      {
+        "name": "Shrewsbury Town",
+        "id": 302,
+        "league": 3,
+        "lat": 52.688,
+        "lon": -2.75
+      },
+      {
+        "name": "Swindon Town",
+        "id": 341,
+        "league": 3,
+        "lat": 51.564,
+        "lon": -1.77
+      },
+      {
+        "name": "Tranmere Rovers",
+        "id": 345,
+        "league": 3,
+        "lat": 53.37,
+        "lon": -3.032
+      },
+      {
+        "name": "Walsall",
+        "id": 401,
+        "league": 3,
+        "lat": 52.565,
+        "lon": -1.99
+      },
+      {
+        "name": "York City",
+        "id": 315,
+        "league": 3,
+        "lat": 53.984,
+        "lon": -1.05
+      }
+    ]
+  },
+  "scotland": {
+    "name": "Scotland",
+    "leagues": [
+      "Premiership",
+      "Championship",
+      "League One",
+      "League Two"
+    ],
+    "clubs": [
+      {
+        "name": "Aberdeen",
+        "id": 263,
+        "league": 0,
+        "lat": 57.159,
+        "lon": -2.088
+      },
+      {
+        "name": "Celtic",
+        "id": 256,
+        "league": 0,
+        "lat": 55.85,
+        "lon": -4.206
+      },
+      {
+        "name": "Dundee",
+        "id": 261,
+        "league": 0,
+        "lat": 56.474,
+        "lon": -2.973
+      },
+      {
+        "name": "Dundee United",
+        "id": 264,
+        "league": 0,
+        "lat": 56.475,
+        "lon": -2.968
+      },
+      {
+        "name": "Falkirk",
+        "id": 254,
+        "league": 0,
+        "lat": 56,
+        "lon": -3.75
+      },
+      {
+        "name": "Heart of Midlothian",
+        "id": 262,
+        "league": 0,
+        "lat": 55.939,
+        "lon": -3.232
+      },
+      {
+        "name": "Hibernian",
+        "id": 258,
+        "league": 0,
+        "lat": 55.961,
+        "lon": -3.165
+      },
+      {
+        "name": "Kilmarnock",
+        "id": 260,
+        "league": 0,
+        "lat": 55.604,
+        "lon": -4.507
+      },
+      {
+        "name": "Motherwell",
+        "id": 266,
+        "league": 0,
+        "lat": 55.78,
+        "lon": -3.98
+      },
+      {
+        "name": "Rangers",
+        "id": 257,
+        "league": 0,
+        "lat": 55.853,
+        "lon": -4.31
+      },
+      {
+        "name": "St Johnstone",
+        "id": 267,
+        "league": 0,
+        "lat": 56.41,
+        "lon": -3.48
+      },
+      {
+        "name": "St Mirren",
+        "id": 250,
+        "league": 0,
+        "lat": 55.85,
+        "lon": -4.43
+      },
+      {
+        "name": "Arbroath",
+        "id": 252,
+        "league": 1,
+        "lat": 56.55,
+        "lon": -2.58
+      },
+      {
+        "name": "Ayr United",
+        "id": 248,
+        "league": 1,
+        "lat": 55.47,
+        "lon": -4.62
+      },
+      {
+        "name": "Dunfermline Athletic",
+        "id": 265,
+        "league": 1,
+        "lat": 56.075,
+        "lon": -3.44
+      },
+      {
+        "name": "Greenock Morton",
+        "id": 411,
+        "league": 1,
+        "lat": 55.94,
+        "lon": -4.73
+      },
+      {
+        "name": "Inverness Caledonian Thistle",
+        "id": 253,
+        "league": 1,
+        "lat": 57.495,
+        "lon": -4.22
+      },
+      {
+        "name": "Livingston",
+        "id": 259,
+        "league": 1,
+        "lat": 55.886,
+        "lon": -3.52
+      },
+      {
+        "name": "Partick Thistle",
+        "id": 247,
+        "league": 1,
+        "lat": 55.882,
+        "lon": -4.269
+      },
+      {
+        "name": "Queen's Park",
+        "id": 422,
+        "league": 1,
+        "lat": 55.825,
+        "lon": -4.25
+      },
+      {
+        "name": "Raith Rovers",
+        "id": 249,
+        "league": 1,
+        "lat": 56.1,
+        "lon": -3.17
+      },
+      {
+        "name": "Stenhousemuir",
+        "id": 405,
+        "league": 1,
+        "lat": 56.028,
+        "lon": -3.815
+      },
+      {
+        "name": "Alloa Athletic",
+        "id": 403,
+        "league": 2,
+        "lat": 56.116,
+        "lon": -3.78
+      },
+      {
+        "name": "Cove Rangers",
+        "id": 2613,
+        "league": 2,
+        "lat": 57.115,
+        "lon": -2.09
+      },
+      {
+        "name": "East Fife",
+        "id": 421,
+        "league": 2,
+        "lat": 56.19,
+        "lon": -2.99
+      },
+      {
+        "name": "Hamilton Academical",
+        "id": 409,
+        "league": 2,
+        "lat": 55.78,
+        "lon": -4.06
+      },
+      {
+        "name": "Ross County",
+        "id": 90001,
+        "league": 2,
+        "lat": 57.596,
+        "lon": -4.42
+      },
+      {
+        "name": "East Kilbride",
+        "id": 17582,
+        "league": 2,
+        "lat": 55.75,
+        "lon": -4.16
+      },
+      {
+        "name": "Montrose",
+        "id": 414,
+        "league": 2,
+        "lat": 56.716,
+        "lon": -2.46
+      },
+      {
+        "name": "Peterhead",
+        "id": 416,
+        "league": 2,
+        "lat": 57.51,
+        "lon": -1.79
+      },
+      {
+        "name": "Queen of the South",
+        "id": 406,
+        "league": 2,
+        "lat": 55.07,
+        "lon": -3.62
+      },
+      {
+        "name": "Airdrieonians",
+        "id": 90002,
+        "league": 2,
+        "lat": 55.86,
+        "lon": -3.96
+      },
+      {
+        "name": "Annan Athletic",
+        "id": 7166,
+        "league": 3,
+        "lat": 54.99,
+        "lon": -3.26
+      },
+      {
+        "name": "Clyde",
+        "id": 255,
+        "league": 3,
+        "lat": 55.781,
+        "lon": -4.058
+      },
+      {
+        "name": "Dumbarton",
+        "id": 415,
+        "league": 3,
+        "lat": 55.94,
+        "lon": -4.56
+      },
+      {
+        "name": "Kelty Hearts",
+        "id": 18018,
+        "league": 3,
+        "lat": 56.13,
+        "lon": -3.38
+      },
+      {
+        "name": "Edinburgh City",
+        "id": 2832,
+        "league": 3,
+        "lat": 55.957,
+        "lon": -3.15
+      },
+      {
+        "name": "Elgin City",
+        "id": 419,
+        "league": 3,
+        "lat": 57.65,
+        "lon": -3.31
+      },
+      {
+        "name": "Forfar Athletic",
+        "id": 408,
+        "league": 3,
+        "lat": 56.65,
+        "lon": -2.89
+      },
+      {
+        "name": "Spartans FC",
+        "id": 18015,
+        "league": 3,
+        "lat": 55.98,
+        "lon": -3.22
+      },
+      {
+        "name": "Stirling Albion",
+        "id": 417,
+        "league": 3,
+        "lat": 56.12,
+        "lon": -3.91
+      },
+      {
+        "name": "Stranraer",
+        "id": 407,
+        "league": 3,
+        "lat": 54.9,
+        "lon": -5.02
+      }
+    ]
+  },
+  "germany": {
+    "name": "Germany",
+    "leagues": [
+      "Bundesliga",
+      "2. Bundesliga",
+      "3. Liga"
+    ],
+    "clubs": [
+      {
+        "name": "1. FC Union Berlin",
+        "id": 598,
+        "league": 0,
+        "lat": 52.46,
+        "lon": 13.57
+      },
+      {
+        "name": "Bayer Leverkusen",
+        "id": 131,
+        "league": 0,
+        "lat": 51.04,
+        "lon": 7
+      },
+      {
+        "name": "Bayern Munich",
+        "id": 132,
+        "league": 0,
+        "lat": 48.218,
+        "lon": 11.625
+      },
+      {
+        "name": "Borussia Dortmund",
+        "id": 124,
+        "league": 0,
+        "lat": 51.49,
+        "lon": 7.45
+      },
+      {
+        "name": "Borussia Mönchengladbach",
+        "id": 268,
+        "league": 0,
+        "lat": 51.17,
+        "lon": 6.38
+      },
+      {
+        "name": "Eintracht Frankfurt",
+        "id": 125,
+        "league": 0,
+        "lat": 50.07,
+        "lon": 8.65
+      },
+      {
+        "name": "FC Augsburg",
+        "id": 3841,
+        "league": 0,
+        "lat": 48.32,
+        "lon": 10.89
+      },
+      {
+        "name": "FC Cologne",
+        "id": 122,
+        "league": 0,
+        "lat": 50.93,
+        "lon": 6.87
+      },
+      {
+        "name": "Hamburg SV",
+        "id": 127,
+        "league": 0,
+        "lat": 53.59,
+        "lon": 9.9
+      },
+      {
+        "name": "Mainz",
+        "id": 2950,
+        "league": 0,
+        "lat": 49.98,
+        "lon": 8.22
+      },
+      {
+        "name": "RB Leipzig",
+        "id": 11420,
+        "league": 0,
+        "lat": 51.35,
+        "lon": 12.35
+      },
+      {
+        "name": "SC Freiburg",
+        "id": 126,
+        "league": 0,
+        "lat": 48.02,
+        "lon": 7.83
+      },
+      {
+        "name": "SC Paderborn 07",
+        "id": 3307,
+        "league": 0,
+        "lat": 51.73,
+        "lon": 8.71
+      },
+      {
+        "name": "SV Elversberg",
+        "id": 10388,
+        "league": 0,
+        "lat": 49.32,
+        "lon": 7.12
+      },
+      {
+        "name": "Schalke 04",
+        "id": 133,
+        "league": 0,
+        "lat": 51.55,
+        "lon": 7.07
+      },
+      {
+        "name": "TSG Hoffenheim",
+        "id": 7911,
+        "league": 0,
+        "lat": 49.24,
+        "lon": 8.89
+      },
+      {
+        "name": "VfB Stuttgart",
+        "id": 134,
+        "league": 0,
+        "lat": 48.79,
+        "lon": 9.23
+      },
+      {
+        "name": "Werder Bremen",
+        "id": 137,
+        "league": 0,
+        "lat": 53.07,
+        "lon": 8.84
+      },
+      {
+        "name": "1. FC Heidenheim 1846",
+        "id": 6418,
+        "league": 1,
+        "lat": 48.67,
+        "lon": 10.14
+      },
+      {
+        "name": "1. FC Magdeburg",
+        "id": 10382,
+        "league": 1,
+        "lat": 52.13,
+        "lon": 11.67
+      },
+      {
+        "name": "1. FC Nürnberg",
+        "id": 269,
+        "league": 1,
+        "lat": 49.43,
+        "lon": 11.13
+      },
+      {
+        "name": "Arminia Bielefeld",
+        "id": 2506,
+        "league": 1,
+        "lat": 52.03,
+        "lon": 8.52
+      },
+      {
+        "name": "Dynamo Dresden",
+        "id": 7017,
+        "league": 1,
+        "lat": 51.04,
+        "lon": 13.75
+      },
+      {
+        "name": "Energie Cottbus",
+        "id": 123,
+        "league": 1,
+        "lat": 51.75,
+        "lon": 14.34
+      },
+      {
+        "name": "Hannover 96",
+        "id": 2428,
+        "league": 1,
+        "lat": 52.36,
+        "lon": 9.73
+      },
+      {
+        "name": "Hertha Berlin",
+        "id": 129,
+        "league": 1,
+        "lat": 52.515,
+        "lon": 13.24
+      },
+      {
+        "name": "Holstein Kiel",
+        "id": 7884,
+        "league": 1,
+        "lat": 54.35,
+        "lon": 10.12
+      },
+      {
+        "name": "Kaiserslautern",
+        "id": 130,
+        "league": 1,
+        "lat": 49.43,
+        "lon": 7.78
+      },
+      {
+        "name": "Karlsruher SC",
+        "id": 4471,
+        "league": 1,
+        "lat": 49.02,
+        "lon": 8.41
+      },
+      {
+        "name": "SV Darmstadt 98",
+        "id": 3812,
+        "league": 1,
+        "lat": 49.86,
+        "lon": 8.67
+      },
+      {
+        "name": "SpVgg Greuther Fürth",
+        "id": 3070,
+        "league": 1,
+        "lat": 49.49,
+        "lon": 10.99
+      },
+      {
+        "name": "St. Pauli",
+        "id": 270,
+        "league": 1,
+        "lat": 53.55,
+        "lon": 9.97
+      },
+      {
+        "name": "TSV Eintracht Braunschweig",
+        "id": 3067,
+        "league": 1,
+        "lat": 52.29,
+        "lon": 10.52
+      },
+      {
+        "name": "VfL Bochum",
+        "id": 121,
+        "league": 1,
+        "lat": 51.49,
+        "lon": 7.24
+      },
+      {
+        "name": "VfL Osnabruck",
+        "id": 7013,
+        "league": 1,
+        "lat": 52.28,
+        "lon": 8.07
+      },
+      {
+        "name": "VfL Wolfsburg",
+        "id": 138,
+        "league": 1,
+        "lat": 52.43,
+        "lon": 10.8
+      },
+      {
+        "name": "Viktoria Köln 1904",
+        "id": 2276267,
+        "league": 2,
+        "lat": 50.945132,
+        "lon": 7.030467,
+        "stadium": "Stadion im Sportpark Höhenberg",
+        "aliases": [
+          "viktoria koln",
+          "viktoria cologne",
+          "viktoria koeln"
+        ]
+      },
+      {
+        "name": "RW Essen",
+        "id": 2008296,
+        "league": 2,
+        "lat": 51.486841,
+        "lon": 6.976265,
+        "stadium": "Stadion an der Hafenstraße",
+        "aliases": [
+          "rot weiss essen",
+          "rot weiß essen",
+          "essen",
+          "rwe"
+        ]
+      },
+      {
+        "name": "MSV Duisburg",
+        "id": 2008293,
+        "league": 2,
+        "lat": 51.408991,
+        "lon": 6.77872,
+        "stadium": "Schauinsland-Reisen-Arena",
+        "aliases": [
+          "duisburg",
+          "msv"
+        ]
+      },
+      {
+        "name": "Alemannia Aachen",
+        "id": 2008396,
+        "league": 2,
+        "lat": 50.793142,
+        "lon": 6.097358,
+        "stadium": "Tivoli",
+        "aliases": [
+          "aachen"
+        ]
+      },
+      {
+        "name": "Wehen Wiesbaden",
+        "id": 2008196,
+        "league": 2,
+        "lat": 50.07123,
+        "lon": 8.256633,
+        "stadium": "BRITA-Arena",
+        "aliases": [
+          "wehen",
+          "wiesbaden"
+        ]
+      },
+      {
+        "name": "Saarbrücken",
+        "id": 2008271,
+        "league": 2,
+        "lat": 49.248033,
+        "lon": 6.984015,
+        "stadium": "Stadion Ludwigspark",
+        "aliases": [
+          "1 fc saarbrucken",
+          "1 fc saarbruecken",
+          "saarbruecken",
+          "fcs"
+        ]
+      },
+      {
+        "name": "Hansa Rostock",
+        "id": 2008294,
+        "league": 2,
+        "lat": 54.084956,
+        "lon": 12.095137,
+        "stadium": "Ostseestadion",
+        "aliases": [
+          "rostock",
+          "hansa"
+        ]
+      },
+      {
+        "name": "Hoffenheim II",
+        "id": 2094940,
+        "league": 2,
+        "lat": 49.278287,
+        "lon": 8.842127,
+        "stadium": "Dietmar-Hopp-Stadion",
+        "aliases": [
+          "hoffenheim 2",
+          "hoffenheim b",
+          "hoffenheim u23"
+        ]
+      },
+      {
+        "name": "Ingolstadt",
+        "id": 2008234,
+        "league": 2,
+        "lat": 48.744927,
+        "lon": 11.485498,
+        "stadium": "Audi Sportpark",
+        "aliases": [
+          "ingolstadt 04"
+        ]
+      },
+      {
+        "name": "Waldhof Mannheim",
+        "id": 2009743,
+        "league": 2,
+        "lat": 49.479463,
+        "lon": 8.502527,
+        "stadium": "Carl-Benz-Stadion",
+        "aliases": [
+          "mannheim",
+          "waldhof"
+        ]
+      },
+      {
+        "name": "VfB Stuttgart II",
+        "id": 2008458,
+        "league": 2,
+        "lat": 48.980488,
+        "lon": 9.393005,
+        "stadium": "WIRmachenDRUCK Arena",
+        "aliases": [
+          "stuttgart 2",
+          "stuttgart b",
+          "stuttgart u23"
+        ]
+      },
+      {
+        "name": "Fortuna Düsseldorf",
+        "id": 2008194,
+        "league": 2,
+        "lat": 51.261546,
+        "lon": 6.733181,
+        "stadium": "Merkur Spiel-Arena",
+        "aliases": [
+          "dusseldorf",
+          "duesseldorf",
+          "fortuna duesseldorf",
+          "f95"
+        ]
+      },
+      {
+        "name": "Preussen Münster",
+        "id": 2008171,
+        "league": 2,
+        "lat": 51.929785,
+        "lon": 7.624592,
+        "stadium": "LVM-Preußenstadion",
+        "aliases": [
+          "munster",
+          "muenster",
+          "preussen muenster",
+          "preußen münster"
+        ]
+      },
+      {
+        "name": "Meppen",
+        "id": 2079904,
+        "league": 2,
+        "lat": 52.708122,
+        "lon": 7.298098,
+        "stadium": "Hänsch-Arena"
+      },
+      {
+        "name": "Jahn Regensburg",
+        "id": 2007789,
+        "league": 2,
+        "lat": 48.990836,
+        "lon": 12.107348,
+        "stadium": "Jahnstadion Regensburg",
+        "aliases": [
+          "ssv jahn regensburg",
+          "regensburg"
+        ]
+      },
+      {
+        "name": "SC Verl",
+        "id": 2007783,
+        "league": 2,
+        "lat": 51.883359,
+        "lon": 8.513482,
+        "stadium": "SPORTCLUB Arena"
+      },
+      {
+        "name": "Würzburger Kickers",
+        "id": 2145486,
+        "league": 2,
+        "lat": 49.767157,
+        "lon": 9.932971,
+        "stadium": "AKON ARENA",
+        "aliases": [
+          "wurzburg",
+          "wuerzburg",
+          "wuerzburger kickers"
+        ]
+      },
+      {
+        "name": "Sonnenhof Großaspach",
+        "id": 2094941,
+        "league": 2,
+        "lat": 48.980488,
+        "lon": 9.393005,
+        "stadium": "WIRmachenDRUCK Arena",
+        "aliases": [
+          "sg sonnenhof grossaspach",
+          "grossaspach",
+          "großaspach"
+        ]
+      },
+      {
+        "name": "Fortuna Köln",
+        "id": 2007786,
+        "league": 2,
+        "lat": 50.91743,
+        "lon": 6.943614,
+        "stadium": "Südstadion",
+        "aliases": [
+          "fortuna cologne",
+          "fortuna koeln"
+        ]
+      },
+      {
+        "name": "TSV Havelse",
+        "id": 2089338,
+        "league": 2,
+        "lat": 52.359991,
+        "lon": 9.731214,
+        "stadium": "Heinz von Heiden-Arena",
+        "aliases": [
+          "havelse"
+        ]
+      }
+    ]
+  },
+  "spain": {
+    "name": "Spain",
+    "leagues": [
+      "La Liga",
+      "Segunda División",
+      "Primera Federación"
+    ],
+    "clubs": [
+      {
+        "name": "Alavés",
+        "id": 96,
+        "league": 0,
+        "lat": 42.84,
+        "lon": -2.69
+      },
+      {
+        "name": "Athletic Club",
+        "id": 93,
+        "league": 0,
+        "lat": 43.26,
+        "lon": -2.95
+      },
+      {
+        "name": "Atlético Madrid",
+        "id": 1068,
+        "league": 0,
+        "lat": 40.436,
+        "lon": -3.6
+      },
+      {
+        "name": "Barcelona",
+        "id": 83,
+        "league": 0,
+        "lat": 41.38,
+        "lon": 2.12
+      },
+      {
+        "name": "Celta Vigo",
+        "id": 85,
+        "league": 0,
+        "lat": 42.21,
+        "lon": -8.74
+      },
+      {
+        "name": "Deportivo",
+        "id": 90,
+        "league": 0,
+        "lat": 43.37,
+        "lon": -8.42
+      },
+      {
+        "name": "Elche",
+        "id": 3751,
+        "league": 0,
+        "lat": 38.27,
+        "lon": -0.66
+      },
+      {
+        "name": "Espanyol",
+        "id": 88,
+        "league": 0,
+        "lat": 41.347,
+        "lon": 2.075
+      },
+      {
+        "name": "Getafe",
+        "id": 2922,
+        "league": 0,
+        "lat": 40.326,
+        "lon": -3.715
+      },
+      {
+        "name": "Levante",
+        "id": 1538,
+        "league": 0,
+        "lat": 39.49,
+        "lon": -0.36
+      },
+      {
+        "name": "Málaga",
+        "id": 99,
+        "league": 0,
+        "lat": 36.73,
+        "lon": -4.43
+      },
+      {
+        "name": "Osasuna",
+        "id": 97,
+        "league": 0,
+        "lat": 42.8,
+        "lon": -1.64
+      },
+      {
+        "name": "Racing Santander",
+        "id": 87,
+        "league": 0,
+        "lat": 43.48,
+        "lon": -3.79
+      },
+      {
+        "name": "Rayo Vallecano",
+        "id": 101,
+        "league": 0,
+        "lat": 40.392,
+        "lon": -3.66
+      },
+      {
+        "name": "Real Betis",
+        "id": 244,
+        "league": 0,
+        "lat": 37.356,
+        "lon": -5.98
+      },
+      {
+        "name": "Real Madrid",
+        "id": 86,
+        "league": 0,
+        "lat": 40.453,
+        "lon": -3.688
+      },
+      {
+        "name": "Real Sociedad",
+        "id": 89,
+        "league": 0,
+        "lat": 43.3,
+        "lon": -1.97
+      },
+      {
+        "name": "Sevilla",
+        "id": 243,
+        "league": 0,
+        "lat": 37.38,
+        "lon": -5.97
+      },
+      {
+        "name": "Valencia",
+        "id": 94,
+        "league": 0,
+        "lat": 39.47,
+        "lon": -0.35
+      },
+      {
+        "name": "Villarreal",
+        "id": 102,
+        "league": 0,
+        "lat": 39.94,
+        "lon": -0.1
+      },
+      {
+        "name": "Albacete",
+        "id": 2737,
+        "league": 1,
+        "lat": 38.98,
+        "lon": -1.85
+      },
+      {
+        "name": "Almería",
+        "id": 6832,
+        "league": 1,
+        "lat": 36.84,
+        "lon": -2.44
+      },
+      {
+        "name": "Burgos",
+        "id": 12597,
+        "league": 1,
+        "lat": 42.34,
+        "lon": -3.68
+      },
+      {
+        "name": "CD Sabadell",
+        "id": 11487,
+        "league": 1,
+        "lat": 41.55,
+        "lon": 2.09
+      },
+      {
+        "name": "Castellón",
+        "id": 4438,
+        "league": 1,
+        "lat": 39.99,
+        "lon": -0.04
+      },
+      {
+        "name": "Ceuta",
+        "id": 5404,
+        "league": 1,
+        "lat": 35.89,
+        "lon": -5.32
+      },
+      {
+        "name": "Cádiz",
+        "id": 3842,
+        "league": 1,
+        "lat": 36.5,
+        "lon": -6.27
+      },
+      {
+        "name": "Córdoba",
+        "id": 8447,
+        "league": 1,
+        "lat": 37.87,
+        "lon": -4.76
+      },
+      {
+        "name": "Eibar",
+        "id": 3752,
+        "league": 1,
+        "lat": 43.18,
+        "lon": -2.47
+      },
+      {
+        "name": "Eldense",
+        "id": 7320,
+        "league": 1,
+        "lat": 38.48,
+        "lon": -0.8
+      },
+      {
+        "name": "FC Andorra",
+        "id": 20179,
+        "league": 1,
+        "lat": 42.5,
+        "lon": 1.52
+      },
+      {
+        "name": "Girona",
+        "id": 9812,
+        "league": 1,
+        "lat": 41.96,
+        "lon": 2.83
+      },
+      {
+        "name": "Granada",
+        "id": 3747,
+        "league": 1,
+        "lat": 37.15,
+        "lon": -3.6
+      },
+      {
+        "name": "Las Palmas",
+        "id": 98,
+        "league": 1,
+        "lat": 28.1,
+        "lon": -15.45
+      },
+      {
+        "name": "Leganés",
+        "id": 17534,
+        "league": 1,
+        "lat": 40.34,
+        "lon": -3.76
+      },
+      {
+        "name": "Mallorca",
+        "id": 84,
+        "league": 1,
+        "lat": 39.59,
+        "lon": 2.63
+      },
+      {
+        "name": "RC Celta Fortuna",
+        "id": 131858,
+        "league": 1,
+        "lat": 42.16,
+        "lon": -8.7
+      },
+      {
+        "name": "Real Oviedo",
+        "id": 92,
+        "league": 1,
+        "lat": 43.36,
+        "lon": -5.87
+      },
+      {
+        "name": "Real Sociedad II",
+        "id": 20983,
+        "league": 1,
+        "lat": 43.28,
+        "lon": -1.96
+      },
+      {
+        "name": "Real Valladolid",
+        "id": 95,
+        "league": 1,
+        "lat": 41.64,
+        "lon": -4.76
+      },
+      {
+        "name": "Sporting Gijón",
+        "id": 3788,
+        "league": 1,
+        "lat": 43.54,
+        "lon": -5.64
+      },
+      {
+        "name": "Tenerife",
+        "id": 245,
+        "league": 1,
+        "lat": 28.46,
+        "lon": -16.26
+      },
+      {
+        "name": "Lugo",
+        "id": 2008206,
+        "league": 2,
+        "lat": 43.003345,
+        "lon": -7.5709,
+        "stadium": "Estadio Anxo Carro"
+      },
+      {
+        "name": "Logroñés",
+        "id": 2007880,
+        "league": 2,
+        "lat": 42.453212,
+        "lon": -2.453379,
+        "stadium": "Estadio Municipal Las Gaunas",
+        "aliases": [
+          "ud logrones"
+        ]
+      },
+      {
+        "name": "Athletic Club B",
+        "id": 2161850,
+        "league": 2,
+        "lat": 43.277526,
+        "lon": -2.838249,
+        "stadium": "Estadio Santa María de Lezama",
+        "aliases": [
+          "bilbao athletic",
+          "athletic bilbao b",
+          "bilbao b",
+          "athletic b"
+        ]
+      },
+      {
+        "name": "Real Avilés CF",
+        "id": 2189594,
+        "league": 2,
+        "lat": 43.557506,
+        "lon": -5.930589,
+        "stadium": "Estadio Román Suárez Puerta",
+        "aliases": [
+          "real aviles industrial",
+          "aviles"
+        ]
+      },
+      {
+        "name": "Mérida",
+        "id": 2008317,
+        "league": 2,
+        "lat": 38.913785,
+        "lon": -6.336601,
+        "stadium": "Estadio Romano José Fouto",
+        "aliases": [
+          "ad merida"
+        ]
+      },
+      {
+        "name": "Real Unión",
+        "id": 2008380,
+        "league": 2,
+        "lat": 43.345483,
+        "lon": -1.785858,
+        "stadium": "Stadium Gal",
+        "aliases": [
+          "real union de irun",
+          "real union irun"
+        ]
+      },
+      {
+        "name": "CD Mirandés",
+        "id": 2004032,
+        "league": 2,
+        "lat": 42.680826,
+        "lon": -2.935431,
+        "stadium": "Estadio Municipal de Anduva"
+      },
+      {
+        "name": "Pontevedra",
+        "id": 2007862,
+        "league": 2,
+        "lat": 42.438653,
+        "lon": -8.641391,
+        "stadium": "Estadio Municipal de Pasarón"
+      },
+      {
+        "name": "CD Extremadura",
+        "id": 3686598,
+        "league": 2,
+        "lat": 38.684367,
+        "lon": -6.414648,
+        "stadium": "Estadio Francisco de la Hera"
+      },
+      {
+        "name": "Ponferradina",
+        "id": 2008005,
+        "league": 2,
+        "lat": 42.557411,
+        "lon": -6.599983,
+        "stadium": "Estadio Municipal El Toralín",
+        "aliases": [
+          "sd ponferradina"
+        ]
+      },
+      {
+        "name": "Racing de Ferrol",
+        "id": 2008474,
+        "league": 2,
+        "lat": 43.491261,
+        "lon": -8.239494,
+        "stadium": "Estadio Municipal da Malata",
+        "aliases": [
+          "ferrol",
+          "racing ferrol"
+        ]
+      },
+      {
+        "name": "Barakaldo",
+        "id": 2007734,
+        "league": 2,
+        "lat": 43.302933,
+        "lon": -2.986554,
+        "stadium": "Estadio Nuevo Lasesarre"
+      },
+      {
+        "name": "Cultural Leonesa",
+        "id": 2001753,
+        "league": 2,
+        "lat": 42.587397,
+        "lon": -5.577064,
+        "stadium": "Estadio Municipal Reino de León",
+        "aliases": [
+          "cultural",
+          "cultural y deportiva leonesa"
+        ]
+      },
+      {
+        "name": "Zamora",
+        "id": 2004031,
+        "league": 2,
+        "lat": 41.486688,
+        "lon": -5.747888,
+        "stadium": "Estadio Ruta de la Plata"
+      },
+      {
+        "name": "Cacereño",
+        "id": 2007809,
+        "league": 2,
+        "lat": 39.487126,
+        "lon": -6.412357,
+        "stadium": "Estadio Príncipe Felipe",
+        "aliases": [
+          "cp cacereno"
+        ]
+      },
+      {
+        "name": "CD Coria",
+        "id": 2189807,
+        "league": 2,
+        "lat": 39.977975,
+        "lon": -6.542659,
+        "stadium": "Estadio La Isla"
+      },
+      {
+        "name": "Unionistas de Salamanca",
+        "id": 2780591,
+        "league": 2,
+        "lat": 40.946757,
+        "lon": -5.665975,
+        "stadium": "Estadio Municipal Reina Sofía",
+        "aliases": [
+          "unionistas"
+        ]
+      },
+      {
+        "name": "RC Deportivo Fabril",
+        "id": 2161745,
+        "league": 2,
+        "lat": 43.251345,
+        "lon": -8.284097,
+        "stadium": "Dépor Training Center Campo Arsenio Iglesias",
+        "aliases": [
+          "deportivo b",
+          "deportivo fabril",
+          "depor b",
+          "fabril",
+          "deportivo la coruna b"
+        ]
+      },
+      {
+        "name": "Arenas Getxo",
+        "id": 2189631,
+        "league": 2,
+        "lat": 43.331468,
+        "lon": -3.006467,
+        "stadium": "Campo Municipal de Gobela",
+        "aliases": [
+          "arenas",
+          "arenas de getxo"
+        ]
+      },
+      {
+        "name": "UD Ourense",
+        "id": 3784666,
+        "league": 2,
+        "lat": 42.340806,
+        "lon": -7.875808,
+        "stadium": "Estadio do Couto",
+        "aliases": [
+          "ourense"
+        ]
+      },
+      {
+        "name": "Real Zaragoza",
+        "id": 2008394,
+        "league": 2,
+        "lat": 41.684111,
+        "lon": -0.895763,
+        "stadium": "Ibercaja Estadio",
+        "aliases": [
+          "zaragoza"
+        ]
+      },
+      {
+        "name": "Cartagena",
+        "id": 2008554,
+        "league": 2,
+        "lat": 37.609697,
+        "lon": -0.99606,
+        "stadium": "Estadio Municipal Cartagonova"
+      },
+      {
+        "name": "Alcorcón",
+        "id": 2161750,
+        "league": 2,
+        "lat": 40.338849,
+        "lon": -3.840467,
+        "stadium": "Estadio Municipal Santo Domingo",
+        "aliases": [
+          "ad alcorcon"
+        ]
+      },
+      {
+        "name": "Villarreal B",
+        "id": 2161771,
+        "league": 2,
+        "lat": 39.944119,
+        "lon": -0.103474,
+        "stadium": "Estadio de la Cerámica"
+      },
+      {
+        "name": "UD Ibiza",
+        "id": 3123073,
+        "league": 2,
+        "lat": 38.913768,
+        "lon": 1.414962,
+        "stadium": "Palladium Can Misses",
+        "aliases": [
+          "ibiza"
+        ]
+      },
+      {
+        "name": "Real Murcia",
+        "id": 2008392,
+        "league": 2,
+        "lat": 38.04224,
+        "lon": -1.144745,
+        "stadium": "Estadio Enrique Roca de Murcia",
+        "aliases": [
+          "murcia"
+        ]
+      },
+      {
+        "name": "Hércules",
+        "id": 2010278,
+        "league": 2,
+        "lat": 38.357315,
+        "lon": -0.492695,
+        "stadium": "Estadio José Rico Pérez",
+        "aliases": [
+          "hercules alicante",
+          "hercules de alicante"
+        ]
+      },
+      {
+        "name": "Antequera",
+        "id": 2161849,
+        "league": 2,
+        "lat": 37.020629,
+        "lon": -4.571954,
+        "stadium": "Estadio El Maulí"
+      },
+      {
+        "name": "Real Jaén",
+        "id": 2007799,
+        "league": 2,
+        "lat": 37.775388,
+        "lon": -3.767366,
+        "stadium": "Estadio Caja Rural La Victoria",
+        "aliases": [
+          "jaen"
+        ]
+      },
+      {
+        "name": "Sant Andreu",
+        "id": 2008229,
+        "league": 2,
+        "lat": 41.42888,
+        "lon": 2.193083,
+        "stadium": "Camp Municipal Narcís Sala",
+        "aliases": [
+          "ue sant andreu"
+        ]
+      },
+      {
+        "name": "Real Madrid Castilla",
+        "id": 2008367,
+        "league": 2,
+        "lat": 40.476929,
+        "lon": -3.614287,
+        "stadium": "Estadio Alfredo Di Stéfano",
+        "aliases": [
+          "castilla",
+          "real madrid b",
+          "madrid castilla"
+        ]
+      },
+      {
+        "name": "SD Huesca",
+        "id": 2096925,
+        "league": 2,
+        "lat": 42.131891,
+        "lon": -0.424599,
+        "stadium": "Estadio El Alcoraz",
+        "aliases": [
+          "huesca"
+        ]
+      },
+      {
+        "name": "Atlético Madrileño",
+        "id": 2161759,
+        "league": 2,
+        "lat": 40.506917,
+        "lon": -3.36038,
+        "stadium": "Centro Deportivo Wanda",
+        "aliases": [
+          "atletico madrid b",
+          "atletico b",
+          "atletico de madrid b"
+        ]
+      },
+      {
+        "name": "CE Europa",
+        "id": 2189639,
+        "league": 2,
+        "lat": 41.411767,
+        "lon": 2.161544,
+        "stadium": "Camp Municipal de Fútbol Nou Sardenya",
+        "aliases": [
+          "europa"
+        ]
+      },
+      {
+        "name": "Algeciras",
+        "id": 2007811,
+        "league": 2,
+        "lat": 36.163105,
+        "lon": -5.465095,
+        "stadium": "Estadio Municipal Nuevo Mirador"
+      },
+      {
+        "name": "Gimnàstic",
+        "id": 2008400,
+        "league": 2,
+        "lat": 41.127039,
+        "lon": 1.272852,
+        "stadium": "Nou Estadi Costa Daurada",
+        "aliases": [
+          "nastic",
+          "gimnastic de tarragona",
+          "nastic de tarragona"
+        ]
+      },
+      {
+        "name": "CDA Águilas FC",
+        "id": 2278806,
+        "league": 2,
+        "lat": 37.40426,
+        "lon": -1.590089,
+        "stadium": "Estadio El Rubial",
+        "aliases": [
+          "aguilas",
+          "cd aguilas"
+        ]
+      },
+      {
+        "name": "CD Teruel",
+        "id": 2190091,
+        "league": 2,
+        "lat": 40.332069,
+        "lon": -1.105955,
+        "stadium": "Estadio de Pinilla"
+      },
+      {
+        "name": "Rayo Majadahonda",
+        "id": 2189674,
+        "league": 2,
+        "lat": 40.457562,
+        "lon": -3.860288,
+        "stadium": "Miniestadio Cerro del Espino",
+        "aliases": [
+          "majadahonda"
+        ]
+      },
+      {
+        "name": "Juventud Torremolinos CF",
+        "id": 2371716,
+        "league": 2,
+        "lat": 36.621383,
+        "lon": -4.509906,
+        "stadium": "Estadio Municipal El Pozuelo",
+        "aliases": [
+          "torremolinos"
+        ]
+      }
+    ]
+  },
+  "italy": {
+    "name": "Italy",
+    "leagues": [
+      "Serie A",
+      "Serie B",
+      "Serie C"
+    ],
+    "clubs": [
+      {
+        "name": "AC Milan",
+        "id": 103,
+        "league": 0,
+        "lat": 45.478,
+        "lon": 9.124
+      },
+      {
+        "name": "AS Roma",
+        "id": 104,
+        "league": 0,
+        "lat": 41.934,
+        "lon": 12.455
+      },
+      {
+        "name": "Atalanta",
+        "id": 105,
+        "league": 0,
+        "lat": 45.71,
+        "lon": 9.68
+      },
+      {
+        "name": "Bologna",
+        "id": 107,
+        "league": 0,
+        "lat": 44.49,
+        "lon": 11.31
+      },
+      {
+        "name": "Cagliari",
+        "id": 2925,
+        "league": 0,
+        "lat": 39.2,
+        "lon": 9.14
+      },
+      {
+        "name": "Como",
+        "id": 2572,
+        "league": 0,
+        "lat": 45.81,
+        "lon": 9.07
+      },
+      {
+        "name": "Fiorentina",
+        "id": 109,
+        "league": 0,
+        "lat": 43.78,
+        "lon": 11.28
+      },
+      {
+        "name": "Frosinone",
+        "id": 4057,
+        "league": 0,
+        "lat": 41.64,
+        "lon": 13.31
+      },
+      {
+        "name": "Genoa",
+        "id": 3263,
+        "league": 0,
+        "lat": 44.416,
+        "lon": 8.95
+      },
+      {
+        "name": "Internazionale",
+        "id": 110,
+        "league": 0,
+        "lat": 45.478,
+        "lon": 9.124
+      },
+      {
+        "name": "Juventus",
+        "id": 111,
+        "league": 0,
+        "lat": 45.11,
+        "lon": 7.64
+      },
+      {
+        "name": "Lazio",
+        "id": 112,
+        "league": 0,
+        "lat": 41.934,
+        "lon": 12.455
+      },
+      {
+        "name": "Lecce",
+        "id": 113,
+        "league": 0,
+        "lat": 40.36,
+        "lon": 18.21
+      },
+      {
+        "name": "Monza",
+        "id": 4007,
+        "league": 0,
+        "lat": 45.58,
+        "lon": 9.3
+      },
+      {
+        "name": "Napoli",
+        "id": 114,
+        "league": 0,
+        "lat": 40.83,
+        "lon": 14.19
+      },
+      {
+        "name": "Parma",
+        "id": 115,
+        "league": 0,
+        "lat": 44.79,
+        "lon": 10.34
+      },
+      {
+        "name": "Sassuolo",
+        "id": 3997,
+        "league": 0,
+        "lat": 44.71,
+        "lon": 10.65
+      },
+      {
+        "name": "Torino",
+        "id": 239,
+        "league": 0,
+        "lat": 45.04,
+        "lon": 7.65
+      },
+      {
+        "name": "Udinese",
+        "id": 118,
+        "league": 0,
+        "lat": 46.08,
+        "lon": 13.2
+      },
+      {
+        "name": "Venezia",
+        "id": 17530,
+        "league": 0,
+        "lat": 45.42,
+        "lon": 12.36
+      },
+      {
+        "name": "Arezzo",
+        "id": 3345,
+        "league": 1,
+        "lat": 43.45,
+        "lon": 11.89
+      },
+      {
+        "name": "Ascoli",
+        "id": 3346,
+        "league": 1,
+        "lat": 42.86,
+        "lon": 13.59
+      },
+      {
+        "name": "Benevento",
+        "id": 4059,
+        "league": 1,
+        "lat": 41.12,
+        "lon": 14.78
+      },
+      {
+        "name": "Carrarese",
+        "id": 3988,
+        "league": 1,
+        "lat": 44.06,
+        "lon": 10.07
+      },
+      {
+        "name": "Catanzaro",
+        "id": 3257,
+        "league": 1,
+        "lat": 38.9,
+        "lon": 16.58
+      },
+      {
+        "name": "Cesena",
+        "id": 3337,
+        "league": 1,
+        "lat": 44.14,
+        "lon": 12.26
+      },
+      {
+        "name": "Cremonese",
+        "id": 4050,
+        "league": 1,
+        "lat": 45.14,
+        "lon": 10.04
+      },
+      {
+        "name": "Empoli",
+        "id": 2574,
+        "league": 1,
+        "lat": 43.73,
+        "lon": 10.95
+      },
+      {
+        "name": "Hellas Verona",
+        "id": 119,
+        "league": 1,
+        "lat": 45.44,
+        "lon": 10.97
+      },
+      {
+        "name": "Juve Stabia",
+        "id": 3975,
+        "league": 1,
+        "lat": 40.7,
+        "lon": 14.48
+      },
+      {
+        "name": "Mantova",
+        "id": 3991,
+        "league": 1,
+        "lat": 45.15,
+        "lon": 10.8
+      },
+      {
+        "name": "Modena",
+        "id": 2573,
+        "league": 1,
+        "lat": 44.65,
+        "lon": 10.92
+      },
+      {
+        "name": "Padova",
+        "id": 3952,
+        "league": 1,
+        "lat": 45.43,
+        "lon": 11.86
+      },
+      {
+        "name": "Palermo",
+        "id": 2923,
+        "league": 1,
+        "lat": 38.15,
+        "lon": 13.34
+      },
+      {
+        "name": "Pisa",
+        "id": 3956,
+        "league": 1,
+        "lat": 43.72,
+        "lon": 10.4
+      },
+      {
+        "name": "Sampdoria",
+        "id": 2734,
+        "league": 1,
+        "lat": 44.416,
+        "lon": 8.95
+      },
+      {
+        "name": "Sudtirol",
+        "id": 11139,
+        "league": 1,
+        "lat": 46.49,
+        "lon": 11.35
+      },
+      {
+        "name": "US Avellino",
+        "id": 4055,
+        "league": 1,
+        "lat": 40.92,
+        "lon": 14.8
+      },
+      {
+        "name": "Vicenza",
+        "id": 120,
+        "league": 1,
+        "lat": 45.54,
+        "lon": 11.55
+      },
+      {
+        "name": "Virtus Entella",
+        "id": 11137,
+        "league": 1,
+        "lat": 44.32,
+        "lon": 9.33
+      },
+      {
+        "name": "Union Brescia",
+        "id": 2189481,
+        "league": 2,
+        "lat": 45.570632,
+        "lon": 10.236994,
+        "stadium": "Stadio Mario Rigamonti",
+        "aliases": [
+          "brescia"
+        ]
+      },
+      {
+        "name": "Cittadella",
+        "id": 2006485,
+        "league": 2,
+        "lat": 45.642878,
+        "lon": 11.781024,
+        "stadium": "Stadio Pier Cesare Tombolato"
+      },
+      {
+        "name": "Trento",
+        "id": 2006097,
+        "league": 2,
+        "lat": 46.064198,
+        "lon": 11.11435,
+        "stadium": "Stadio Briamasco"
+      },
+      {
+        "name": "Ospitaletto",
+        "id": 2006494,
+        "league": 2,
+        "lat": 45.558191,
+        "lon": 10.065945,
+        "stadium": "Stadio Comunale Ospitaletto"
+      },
+      {
+        "name": "Lecco",
+        "id": 2006512,
+        "league": 2,
+        "lat": 45.857776,
+        "lon": 9.398879,
+        "stadium": "Stadio Rigamonti Ceppi"
+      },
+      {
+        "name": "Arzignano Valchiampo",
+        "id": 2583958,
+        "league": 2,
+        "lat": 45.519046,
+        "lon": 11.324084,
+        "stadium": "Stadio Tommaso Dal Molin",
+        "aliases": [
+          "arzignano"
+        ]
+      },
+      {
+        "name": "Treviso",
+        "id": 2009871,
+        "league": 2,
+        "lat": 45.670043,
+        "lon": 12.256107,
+        "stadium": "Stadio Omobono Tenni"
+      },
+      {
+        "name": "Alcione Milano",
+        "id": 2655295,
+        "league": 2,
+        "lat": 45.635512,
+        "lon": 9.208152,
+        "stadium": "Stadio Ferruccio",
+        "aliases": [
+          "alcione",
+          "alcione milan"
+        ]
+      },
+      {
+        "name": "Juventus Next Gen",
+        "id": 2956184,
+        "league": 2,
+        "lat": 44.920327,
+        "lon": 8.616736,
+        "stadium": "Stadio Giuseppe Moccagatta",
+        "aliases": [
+          "juve next gen",
+          "juventus u23",
+          "juve u23",
+          "juventus b",
+          "juve b"
+        ]
+      },
+      {
+        "name": "Pergolettese",
+        "id": 2474521,
+        "league": 2,
+        "lat": 45.35806,
+        "lon": 9.675999,
+        "stadium": "Stadio Comunale Giuseppe Voltini"
+      },
+      {
+        "name": "Renate",
+        "id": 2177522,
+        "league": 2,
+        "lat": 45.654226,
+        "lon": 9.149594,
+        "stadium": "Stadio Mino Favini"
+      },
+      {
+        "name": "AlbinoLeffe",
+        "id": 2009832,
+        "league": 2,
+        "lat": 45.632133,
+        "lon": 9.670253,
+        "stadium": "AlbinoLeffe Stadium"
+      },
+      {
+        "name": "Novara",
+        "id": 2006269,
+        "league": 2,
+        "lat": 45.43577,
+        "lon": 8.596013,
+        "stadium": "Stadio Comunale Silvio Piola"
+      },
+      {
+        "name": "Pro Vercelli",
+        "id": 2189486,
+        "league": 2,
+        "lat": 45.31984,
+        "lon": 8.421358,
+        "stadium": "Stadio Silvio Piola"
+      },
+      {
+        "name": "Lumezzane",
+        "id": 2006452,
+        "league": 2,
+        "lat": 45.654968,
+        "lon": 10.236254,
+        "stadium": "Stadio Tullio Saleri"
+      },
+      {
+        "name": "Desenzano",
+        "id": 2959002,
+        "league": 2,
+        "lat": 45.558191,
+        "lon": 10.065945,
+        "stadium": "Stadio Comunale Ospitaletto",
+        "aliases": [
+          "desenzano calcio"
+        ]
+      },
+      {
+        "name": "Carpi",
+        "id": 2208931,
+        "league": 2,
+        "lat": 44.784128,
+        "lon": 10.86245,
+        "stadium": "Comunale Dorando Pietri"
+      },
+      {
+        "name": "Folgore Caratese",
+        "id": 2583929,
+        "league": 2,
+        "lat": 45.632133,
+        "lon": 9.670253,
+        "stadium": "AlbinoLeffe Stadium",
+        "aliases": [
+          "caratese"
+        ]
+      },
+      {
+        "name": "Dolomiti Bellunesi",
+        "id": 3295924,
+        "league": 2,
+        "lat": 46.02335,
+        "lon": 11.904179,
+        "stadium": "Stadio Zugni Tauro",
+        "aliases": [
+          "dolomiti",
+          "bellunesi"
+        ]
+      },
+      {
+        "name": "Giana Erminio",
+        "id": 2568741,
+        "league": 2,
+        "lat": 45.528824,
+        "lon": 9.402044,
+        "stadium": "Stadio Comunale Città di Gorgonzola",
+        "aliases": [
+          "giana"
+        ]
+      },
+      {
+        "name": "Spezia",
+        "id": 2009881,
+        "league": 2,
+        "lat": 44.102202,
+        "lon": 9.808903,
+        "stadium": "Stadio Alberto Picco"
+      },
+      {
+        "name": "Ravenna",
+        "id": 2008545,
+        "league": 2,
+        "lat": 44.406247,
+        "lon": 12.194835,
+        "stadium": "Stadio Comunale Bruno Benelli"
+      },
+      {
+        "name": "Pescara",
+        "id": 2009878,
+        "league": 2,
+        "lat": 42.455282,
+        "lon": 14.229704,
+        "stadium": "Stadio Adriatico - Giovanni Cornacchia"
+      },
+      {
+        "name": "Guidonia Montecelio",
+        "id": 3667898,
+        "league": 2,
+        "lat": 42.001569,
+        "lon": 12.726363,
+        "stadium": "Stadio Comunale Città dell'aria",
+        "aliases": [
+          "guidonia",
+          "guidonia montecelio 1937"
+        ]
+      },
+      {
+        "name": "Latina",
+        "id": 2212660,
+        "league": 2,
+        "lat": 41.463901,
+        "lon": 12.898531,
+        "stadium": "Stadio Comunale Domenico Francioni"
+      },
+      {
+        "name": "Reggiana",
+        "id": 2006500,
+        "league": 2,
+        "lat": 44.714637,
+        "lon": 10.649711,
+        "stadium": "MAPEI Stadium - Città del Tricolore"
+      },
+      {
+        "name": "Torres",
+        "id": 2007856,
+        "league": 2,
+        "lat": 40.718128,
+        "lon": 8.579711,
+        "stadium": "Stadio Vanni Sanna",
+        "aliases": [
+          "sassari torres",
+          "torres sassari"
+        ]
+      },
+      {
+        "name": "Pineto",
+        "id": 2770928,
+        "league": 2,
+        "lat": 42.610244,
+        "lon": 14.053541,
+        "stadium": "Stadio Comunale Mimmo Pavone"
+      },
+      {
+        "name": "Perugia",
+        "id": 2008685,
+        "league": 2,
+        "lat": 43.106216,
+        "lon": 12.357023,
+        "stadium": "Stadio Renato Curi"
+      },
+      {
+        "name": "Grosseto",
+        "id": 2006505,
+        "league": 2,
+        "lat": 42.759129,
+        "lon": 11.107199,
+        "stadium": "Stadio Olimpico Carlo Zecchini"
+      },
+      {
+        "name": "Atalanta U23",
+        "id": 3524591,
+        "league": 2,
+        "lat": 45.500489,
+        "lon": 9.635675,
+        "stadium": "Stadio Comunale",
+        "aliases": [
+          "atalanta b",
+          "atalanta ii",
+          "atalanta under 23"
+        ]
+      },
+      {
+        "name": "Forlì",
+        "id": 2006071,
+        "league": 2,
+        "lat": 44.213533,
+        "lon": 12.057763,
+        "stadium": "Stadio Tullo Morgagni"
+      },
+      {
+        "name": "Livorno",
+        "id": 2008537,
+        "league": 2,
+        "lat": 43.526643,
+        "lon": 10.314397,
+        "stadium": "Stadio Armando Picchi"
+      },
+      {
+        "name": "Campobasso",
+        "id": 2212658,
+        "league": 2,
+        "lat": 41.570043,
+        "lon": 14.630914,
+        "stadium": "Axum Molinari Stadium"
+      },
+      {
+        "name": "Pianese",
+        "id": 2584069,
+        "league": 2,
+        "lat": 42.850044,
+        "lon": 11.688831,
+        "stadium": "Stadio Comunale"
+      },
+      {
+        "name": "Gubbio",
+        "id": 2006061,
+        "league": 2,
+        "lat": 43.349981,
+        "lon": 12.567667,
+        "stadium": "Stadio Pietro Barbetti"
+      },
+      {
+        "name": "Vado",
+        "id": 2583897,
+        "league": 2,
+        "lat": 44.273045,
+        "lon": 9.416356,
+        "stadium": "Stadio Giuseppe Sivori"
+      },
+      {
+        "name": "Sambenedettese",
+        "id": 2008482,
+        "league": 2,
+        "lat": 42.930599,
+        "lon": 13.890109,
+        "stadium": "Stadio Riviera delle Palme",
+        "aliases": [
+          "samb",
+          "sambenedettese calcio"
+        ]
+      },
+      {
+        "name": "Vis Pesaro",
+        "id": 2006049,
+        "league": 2,
+        "lat": 43.899578,
+        "lon": 12.905524,
+        "stadium": "Stadio Tonino Benelli",
+        "aliases": [
+          "pesaro"
+        ]
+      },
+      {
+        "name": "Ostia Mare",
+        "id": 2584107,
+        "league": 2,
+        "lat": 41.721954,
+        "lon": 12.300991,
+        "stadium": "Stadio Anco Marzio"
+      },
+      {
+        "name": "Potenza",
+        "id": 2006099,
+        "league": 2,
+        "lat": 40.634127,
+        "lon": 15.804316,
+        "stadium": "Stadio Comunale Alfredo Viviani"
+      },
+      {
+        "name": "Bari",
+        "id": 2009976,
+        "league": 2,
+        "lat": 41.084721,
+        "lon": 16.840137,
+        "stadium": "Stadio Comunale San Nicola"
+      },
+      {
+        "name": "Monopoli",
+        "id": 2189506,
+        "league": 2,
+        "lat": 40.95715,
+        "lon": 17.293489,
+        "stadium": "Stadio Vito Simone Veneziani"
+      },
+      {
+        "name": "Audace Cerignola",
+        "id": 2867620,
+        "league": 2,
+        "lat": 41.266386,
+        "lon": 15.888886,
+        "stadium": "Campo Comunale Domenico Monterisi",
+        "aliases": [
+          "cerignola"
+        ]
+      },
+      {
+        "name": "AZ Picerno",
+        "id": 2674807,
+        "league": 2,
+        "lat": 40.641325,
+        "lon": 15.645637,
+        "stadium": "Stadio Comunale Donato Curcio",
+        "aliases": [
+          "picerno"
+        ]
+      },
+      {
+        "name": "Catania",
+        "id": 2008530,
+        "league": 2,
+        "lat": 37.515772,
+        "lon": 15.071536,
+        "stadium": "Stadio Angelo Massimino"
+      },
+      {
+        "name": "Casertana",
+        "id": 2277990,
+        "league": 2,
+        "lat": 41.074507,
+        "lon": 14.346498,
+        "stadium": "Stadio Comunale Alberto Pinto"
+      },
+      {
+        "name": "Inter U23",
+        "id": 3790497,
+        "league": 2,
+        "lat": 45.583064,
+        "lon": 9.308116,
+        "stadium": "U-Power Stadium",
+        "aliases": [
+          "inter milan u23",
+          "inter b",
+          "inter ii",
+          "internazionale u23",
+          "inter under 23"
+        ]
+      },
+      {
+        "name": "Sorrento",
+        "id": 2088998,
+        "league": 2,
+        "lat": 40.641325,
+        "lon": 15.645637,
+        "stadium": "Stadio Comunale Donato Curcio"
+      },
+      {
+        "name": "Scafatese",
+        "id": 2189505,
+        "league": 2,
+        "lat": 40.340975,
+        "lon": 14.999911,
+        "stadium": "Stadio Raffaele Guariglia"
+      },
+      {
+        "name": "Casarano",
+        "id": 2006460,
+        "league": 2,
+        "lat": 40.014567,
+        "lon": 18.155605,
+        "stadium": "Stadio Giuseppe Capozza"
+      },
+      {
+        "name": "Team Altamura",
+        "id": 2867623,
+        "league": 2,
+        "lat": 40.836805,
+        "lon": 16.557682,
+        "stadium": "Stadio Comunale Tonino D'Angelo",
+        "aliases": [
+          "altamura"
+        ]
+      },
+      {
+        "name": "Cavese",
+        "id": 2006063,
+        "league": 2,
+        "lat": 40.709902,
+        "lon": 14.702389,
+        "stadium": "Stadio Comunale Simonetta Lamberti"
+      },
+      {
+        "name": "Savoia",
+        "id": 2006474,
+        "league": 2,
+        "lat": 40.762471,
+        "lon": 14.433372,
+        "stadium": "Stadio Alfredo Giraud"
+      },
+      {
+        "name": "Barletta",
+        "id": 2145014,
+        "league": 2,
+        "lat": 41.312589,
+        "lon": 16.283841,
+        "stadium": "Stadio Cosimo Puttilli"
+      },
+      {
+        "name": "Salernitana",
+        "id": 2006480,
+        "league": 2,
+        "lat": 40.645614,
+        "lon": 14.82362,
+        "stadium": "Stadio Arechi"
+      },
+      {
+        "name": "Cosenza",
+        "id": 2006456,
+        "league": 2,
+        "lat": 39.310075,
+        "lon": 16.230808,
+        "stadium": "Stadio San Vito-Luigi Marulla"
+      },
+      {
+        "name": "Foggia",
+        "id": 2006466,
+        "league": 2,
+        "lat": 41.454869,
+        "lon": 15.542167,
+        "stadium": "Stadio Comunale Pino Zaccheria"
+      },
+      {
+        "name": "Giugliano",
+        "id": 2006040,
+        "league": 2,
+        "lat": 40.927709,
+        "lon": 14.172177,
+        "stadium": "Stadio Comunale Alberto De Cristofaro"
+      },
+      {
+        "name": "Crotone",
+        "id": 2009884,
+        "league": 2,
+        "lat": 39.079254,
+        "lon": 17.116672,
+        "stadium": "Stadio Ezio Scida"
+      }
+    ]
+  },
+  "france": {
+    "name": "France",
+    "leagues": [
+      "Ligue 1",
+      "Ligue 2",
+      "Ligue 3"
+    ],
+    "clubs": [
+      {
+        "name": "AJ Auxerre",
+        "id": 172,
+        "league": 0,
+        "lat": 47.79,
+        "lon": 3.59
+      },
+      {
+        "name": "AS Monaco",
+        "id": 174,
+        "league": 0,
+        "lat": 43.73,
+        "lon": 7.42
+      },
+      {
+        "name": "Angers",
+        "id": 7868,
+        "league": 0,
+        "lat": 47.46,
+        "lon": -0.53
+      },
+      {
+        "name": "Brest",
+        "id": 6997,
+        "league": 0,
+        "lat": 48.4,
+        "lon": -4.46
+      },
+      {
+        "name": "Le Havre AC",
+        "id": 3236,
+        "league": 0,
+        "lat": 49.5,
+        "lon": 0.17
+      },
+      {
+        "name": "Le Mans",
+        "id": 2697,
+        "league": 0,
+        "lat": 47.95,
+        "lon": 0.22
+      },
+      {
+        "name": "Lens",
+        "id": 175,
+        "league": 0,
+        "lat": 50.43,
+        "lon": 2.81
+      },
+      {
+        "name": "Lille",
+        "id": 166,
+        "league": 0,
+        "lat": 50.61,
+        "lon": 3.13
+      },
+      {
+        "name": "Lorient",
+        "id": 273,
+        "league": 0,
+        "lat": 47.75,
+        "lon": -3.37
+      },
+      {
+        "name": "Lyon",
+        "id": 167,
+        "league": 0,
+        "lat": 45.76,
+        "lon": 4.98
+      },
+      {
+        "name": "Marseille",
+        "id": 176,
+        "league": 0,
+        "lat": 43.27,
+        "lon": 5.4
+      },
+      {
+        "name": "Nice",
+        "id": 2502,
+        "league": 0,
+        "lat": 43.71,
+        "lon": 7.19
+      },
+      {
+        "name": "Paris FC",
+        "id": 6851,
+        "league": 0,
+        "lat": 48.843,
+        "lon": 2.253
+      },
+      {
+        "name": "Paris Saint-Germain",
+        "id": 160,
+        "league": 0,
+        "lat": 48.841,
+        "lon": 2.253
+      },
+      {
+        "name": "Stade Rennais",
+        "id": 169,
+        "league": 0,
+        "lat": 48.107,
+        "lon": -1.71
+      },
+      {
+        "name": "Strasbourg",
+        "id": 180,
+        "league": 0,
+        "lat": 48.56,
+        "lon": 7.75
+      },
+      {
+        "name": "Toulouse",
+        "id": 179,
+        "league": 0,
+        "lat": 43.58,
+        "lon": 1.43
+      },
+      {
+        "name": "Troyes",
+        "id": 170,
+        "league": 0,
+        "lat": 48.3,
+        "lon": 4.1
+      },
+      {
+        "name": "AS Nancy Lorraine",
+        "id": 3267,
+        "league": 1,
+        "lat": 48.7,
+        "lon": 6.21
+      },
+      {
+        "name": "Annecy",
+        "id": 18066,
+        "league": 1,
+        "lat": 45.92,
+        "lon": 6.12
+      },
+      {
+        "name": "Boulogne",
+        "id": 7869,
+        "league": 1,
+        "lat": 50.72,
+        "lon": 1.61
+      },
+      {
+        "name": "Clermont Foot",
+        "id": 3171,
+        "league": 1,
+        "lat": 45.82,
+        "lon": 3.12
+      },
+      {
+        "name": "Dijon FCO",
+        "id": 3170,
+        "league": 1,
+        "lat": 47.32,
+        "lon": 5.07
+      },
+      {
+        "name": "Dunkerque",
+        "id": 7732,
+        "league": 1,
+        "lat": 51.04,
+        "lon": 2.38
+      },
+      {
+        "name": "Grenoble",
+        "id": 6994,
+        "league": 1,
+        "lat": 45.19,
+        "lon": 5.74
+      },
+      {
+        "name": "Guingamp",
+        "id": 171,
+        "league": 1,
+        "lat": 48.56,
+        "lon": -3.16
+      },
+      {
+        "name": "Metz",
+        "id": 177,
+        "league": 1,
+        "lat": 49.11,
+        "lon": 6.16
+      },
+      {
+        "name": "Montpellier",
+        "id": 274,
+        "league": 1,
+        "lat": 43.62,
+        "lon": 3.81
+      },
+      {
+        "name": "Nantes",
+        "id": 165,
+        "league": 1,
+        "lat": 47.26,
+        "lon": -1.52
+      },
+      {
+        "name": "Pau",
+        "id": 10678,
+        "league": 1,
+        "lat": 43.31,
+        "lon": -0.32
+      },
+      {
+        "name": "Red Star FC 93",
+        "id": 11884,
+        "league": 1,
+        "lat": 48.9,
+        "lon": 2.34
+      },
+      {
+        "name": "Rodez Aveyron",
+        "id": 7719,
+        "league": 1,
+        "lat": 44.36,
+        "lon": 2.57
+      },
+      {
+        "name": "Saint-Étienne",
+        "id": 178,
+        "league": 1,
+        "lat": 45.46,
+        "lon": 4.39
+      },
+      {
+        "name": "Sochaux",
+        "id": 272,
+        "league": 1,
+        "lat": 47.51,
+        "lon": 6.81
+      },
+      {
+        "name": "Stade Laval",
+        "id": 3266,
+        "league": 1,
+        "lat": 48.08,
+        "lon": -0.76
+      },
+      {
+        "name": "Stade de Reims",
+        "id": 3243,
+        "league": 1,
+        "lat": 49.25,
+        "lon": 4.02
+      },
+      {
+        "name": "La Roche VF",
+        "id": 2007725,
+        "league": 2,
+        "lat": 46.67132,
+        "lon": -1.440636,
+        "stadium": "Stade Henri-Desgrange",
+        "aliases": [
+          "la roche",
+          "la roche sur yon",
+          "la roche vendee football"
+        ]
+      },
+      {
+        "name": "Amiens",
+        "id": 2008587,
+        "league": 2,
+        "lat": 49.894201,
+        "lon": 2.26332,
+        "stadium": "Stade Crédit Agricole la Licorne"
+      },
+      {
+        "name": "Rouen",
+        "id": 2008582,
+        "league": 2,
+        "lat": 49.411053,
+        "lon": 1.070746,
+        "stadium": "Stade Robert-Diochon",
+        "aliases": [
+          "rouen 1899"
+        ]
+      },
+      {
+        "name": "Versailles",
+        "id": 2191111,
+        "league": 2,
+        "lat": 48.912583,
+        "lon": 2.081496,
+        "stadium": "Stade Georges-Lefèvre",
+        "aliases": [
+          "versailles 78"
+        ]
+      },
+      {
+        "name": "Cannes",
+        "id": 2007826,
+        "league": 2,
+        "lat": 43.553043,
+        "lon": 6.964892,
+        "stadium": "Stade Pierre-de-Coubertin"
+      },
+      {
+        "name": "FC Fleury 91",
+        "id": 2238687,
+        "league": 2,
+        "lat": 48.62219,
+        "lon": 2.392938,
+        "stadium": "Essonne Stadium",
+        "aliases": [
+          "fleury"
+        ]
+      },
+      {
+        "name": "Concarneau",
+        "id": 2047207,
+        "league": 2,
+        "lat": 47.889176,
+        "lon": -3.913622,
+        "stadium": "Stade Guy-Piriou",
+        "aliases": [
+          "us concarneau"
+        ]
+      },
+      {
+        "name": "Caen",
+        "id": 2007819,
+        "league": 2,
+        "lat": 49.179494,
+        "lon": -0.396801,
+        "stadium": "Stade Michel-d'Ornano",
+        "aliases": [
+          "sm caen",
+          "stade malherbe caen"
+        ]
+      },
+      {
+        "name": "Quevilly",
+        "id": 2002517,
+        "league": 2,
+        "lat": 49.411053,
+        "lon": 1.070746,
+        "stadium": "Stade Robert-Diochon",
+        "aliases": [
+          "quevilly rouen",
+          "quevilly rouen metropole",
+          "qrm",
+          "us quevilly"
+        ]
+      },
+      {
+        "name": "Orléans",
+        "id": 2047211,
+        "league": 2,
+        "lat": 47.840685,
+        "lon": 1.941681,
+        "stadium": "Stade de la Source"
+      },
+      {
+        "name": "Le Puy",
+        "id": 2293257,
+        "league": 2,
+        "lat": 45.046587,
+        "lon": 3.874011,
+        "stadium": "Stade Charles-Massot",
+        "aliases": [
+          "le puy foot 43",
+          "le puy en velay"
+        ]
+      },
+      {
+        "name": "Thionville Lusitanos",
+        "id": 3308840,
+        "league": 2,
+        "lat": 49.366313,
+        "lon": 6.140327,
+        "stadium": "Stade de Guentrange",
+        "aliases": [
+          "thionville",
+          "us thionville lusitanos"
+        ]
+      },
+      {
+        "name": "SC Bastia",
+        "id": 2007794,
+        "league": 2,
+        "lat": 42.65144,
+        "lon": 9.442674,
+        "stadium": "Stade Armand-Césari"
+      },
+      {
+        "name": "Paris 13 Atlético",
+        "id": 2238671,
+        "league": 2,
+        "lat": 48.818517,
+        "lon": 2.346643,
+        "stadium": "Stade Sébastien-Charléty",
+        "aliases": [
+          "paris 13",
+          "paris 13 atletico",
+          "paris 13 athletico"
+        ]
+      },
+      {
+        "name": "Valenciennes",
+        "id": 2009873,
+        "league": 2,
+        "lat": 50.348056,
+        "lon": 3.533056,
+        "stadium": "Stade du Hainaut"
+      },
+      {
+        "name": "Villefranche Beaujolais",
+        "id": 2161694,
+        "league": 2,
+        "lat": 45.999965,
+        "lon": 4.707266,
+        "stadium": "Stade Armand-Chouffet",
+        "aliases": [
+          "villefranche",
+          "villefranche sur saone"
+        ]
+      },
+      {
+        "name": "SC Aubagne Air Bel",
+        "id": 2293443,
+        "league": 2,
+        "lat": 43.293848,
+        "lon": 5.562354,
+        "stadium": "Stade de Lattre-de-Tassigny",
+        "aliases": [
+          "aubagne",
+          "aubagne air bel"
+        ]
+      },
+      {
+        "name": "Bourg en Bresse Péronnas",
+        "id": 2006246,
+        "league": 2,
+        "lat": 46.210053,
+        "lon": 5.237217,
+        "stadium": "Stade Marcel-Verchère",
+        "aliases": [
+          "bourg",
+          "bourg en bresse",
+          "bourg peronnas",
+          "fbbp 01",
+          "football bourg en bresse peronnas 01"
+        ]
+      }
+    ]
+  },
+  "turkiye": {
+    "name": "Türkiye",
+    "leagues": [
+      "Süper Lig",
+      "1. Lig",
+      "2. Lig",
+      "3. Lig"
+    ],
+    "clubs": [
+      {
+        "name": "Galatasaray",
+        "id": 2008637,
+        "league": 0,
+        "lat": 41.103,
+        "lon": 28.991
+      },
+      {
+        "name": "Trabzonspor",
+        "id": 2009752,
+        "league": 0,
+        "lat": 41.005,
+        "lon": 39.645
+      },
+      {
+        "name": "Beşiktaş",
+        "id": 2010188,
+        "league": 0,
+        "lat": 41.039,
+        "lon": 28.995
+      },
+      {
+        "name": "Amed Sportif",
+        "id": 2096498,
+        "league": 0,
+        "lat": 37.943,
+        "lon": 40.136
+      },
+      {
+        "name": "Fenerbahçe",
+        "id": 2008695,
+        "league": 0,
+        "lat": 40.988,
+        "lon": 29.036
+      },
+      {
+        "name": "Kasımpaşa",
+        "id": 2004685,
+        "league": 0,
+        "lat": 41.033,
+        "lon": 28.972
+      },
+      {
+        "name": "Kocaelispor",
+        "id": 2001569,
+        "league": 0,
+        "lat": 40.761,
+        "lon": 30.026
+      },
+      {
+        "name": "Başakşehir",
+        "id": 2001933,
+        "league": 0,
+        "lat": 41.123,
+        "lon": 28.809
+      },
+      {
+        "name": "Rizespor",
+        "id": 2002166,
+        "league": 0,
+        "lat": 41.042,
+        "lon": 40.569
+      },
+      {
+        "name": "Göztepe",
+        "id": 2001925,
+        "league": 0,
+        "lat": 38.396,
+        "lon": 27.074
+      },
+      {
+        "name": "Çorum FK",
+        "id": 2357274,
+        "league": 0,
+        "lat": 40.535,
+        "lon": 34.968
+      },
+      {
+        "name": "Gençlerbirliği",
+        "id": 2007800,
+        "league": 0,
+        "lat": 39.98,
+        "lon": 32.711
+      },
+      {
+        "name": "Erzurumspor FK",
+        "id": 2281467,
+        "league": 0,
+        "lat": 39.907,
+        "lon": 41.242
+      },
+      {
+        "name": "Konyaspor",
+        "id": 2008622,
+        "league": 0,
+        "lat": 37.946,
+        "lon": 32.488
+      },
+      {
+        "name": "Alanyaspor",
+        "id": 2004678,
+        "league": 0,
+        "lat": 36.563,
+        "lon": 32.08
+      },
+      {
+        "name": "Samsunspor",
+        "id": 2009750,
+        "league": 0,
+        "lat": 41.229,
+        "lon": 36.457
+      },
+      {
+        "name": "Gaziantep FK",
+        "id": 2004081,
+        "league": 0,
+        "lat": 37.125,
+        "lon": 37.383
+      },
+      {
+        "name": "Eyüpspor",
+        "id": 2004681,
+        "league": 0,
+        "lat": 41.05,
+        "lon": 28.934
+      },
+      {
+        "name": "Bursaspor",
+        "id": 2010270,
+        "league": 1,
+        "lat": 40.21,
+        "lon": 29.009
+      },
+      {
+        "name": "Kayserispor",
+        "id": 2010182,
+        "league": 1,
+        "lat": 38.738,
+        "lon": 35.424
+      },
+      {
+        "name": "Iğdır FK",
+        "id": 3281818,
+        "league": 1,
+        "lat": 39.92,
+        "lon": 44.04
+      },
+      {
+        "name": "Batman Petrolspor",
+        "id": 2163008,
+        "league": 1,
+        "lat": 37.92,
+        "lon": 41.13
+      },
+      {
+        "name": "Bodrum FK",
+        "id": 2658811,
+        "league": 1,
+        "lat": 37.041,
+        "lon": 27.43
+      },
+      {
+        "name": "Keçiörengücü",
+        "id": 2008387,
+        "league": 1,
+        "lat": 39.989,
+        "lon": 32.861
+      },
+      {
+        "name": "Esenler Erokspor",
+        "id": 2863838,
+        "league": 1,
+        "lat": 41.064,
+        "lon": 28.962
+      },
+      {
+        "name": "Antalyaspor",
+        "id": 2001931,
+        "league": 1,
+        "lat": 36.889,
+        "lon": 30.669
+      },
+      {
+        "name": "Fatih Karagümrük",
+        "id": 2002088,
+        "league": 1,
+        "lat": 41.074,
+        "lon": 28.765
+      },
+      {
+        "name": "Ümraniyespor",
+        "id": 2281460,
+        "league": 1,
+        "lat": 41.022,
+        "lon": 29.115
+      },
+      {
+        "name": "Mardin 1969 Spor",
+        "id": 3088486,
+        "league": 1,
+        "lat": 37.317,
+        "lon": 40.724
+      },
+      {
+        "name": "Muğlaspor",
+        "id": 2178387,
+        "league": 1,
+        "lat": 37.217,
+        "lon": 28.366
+      },
+      {
+        "name": "Sarıyer",
+        "id": 2002090,
+        "league": 1,
+        "lat": 41.17,
+        "lon": 29.053
+      },
+      {
+        "name": "Manisa Futbol Kulübü",
+        "id": 2658812,
+        "league": 1,
+        "lat": 38.62,
+        "lon": 27.38
+      },
+      {
+        "name": "Bandırmaspor",
+        "id": 2162975,
+        "league": 1,
+        "lat": 40.351,
+        "lon": 27.973
+      },
+      {
+        "name": "Van Spor Kulübü",
+        "id": 2146408,
+        "league": 1,
+        "lat": 38.5,
+        "lon": 43.389
+      },
+      {
+        "name": "Pendikspor",
+        "id": 2095745,
+        "league": 1,
+        "lat": 40.884,
+        "lon": 29.235
+      },
+      {
+        "name": "İstanbulspor",
+        "id": 2106560,
+        "league": 1,
+        "lat": 41.012,
+        "lon": 28.607
+      },
+      {
+        "name": "Sivasspor",
+        "id": 2006265,
+        "league": 1,
+        "lat": 39.748,
+        "lon": 36.975
+      },
+      {
+        "name": "Boluspor",
+        "id": 2004675,
+        "league": 1,
+        "lat": 40.734,
+        "lon": 31.598
+      },
+      {
+        "name": "Elazığspor",
+        "id": 4002292,
+        "league": 2,
+        "lat": 38.674,
+        "lon": 39.216,
+        "aliases": [
+          "Elazığ"
+        ]
+      },
+      {
+        "name": "Güzide Gebze Spor Kulübü",
+        "id": 4050814,
+        "league": 2,
+        "lat": 40.799,
+        "lon": 29.438,
+        "aliases": [
+          "Gebzespor",
+          "Güzide Gebzespor",
+          "Gebze"
+        ]
+      },
+      {
+        "name": "Muş SK",
+        "id": 4069053,
+        "league": 2,
+        "lat": 38.74,
+        "lon": 41.49,
+        "aliases": [
+          "Muşspor",
+          "Muş Spor Kulübü",
+          "Muş 1984 Muşspor",
+          "Muş"
+        ]
+      },
+      {
+        "name": "Aliağa FK",
+        "id": 4043875,
+        "league": 2,
+        "lat": 38.801,
+        "lon": 26.97,
+        "aliases": [
+          "Aliağa Futbol",
+          "Aliağaspor",
+          "Aliağa FAŞ",
+          "Aliağa"
+        ]
+      },
+      {
+        "name": "Çorlu Spor 1947",
+        "id": 4044008,
+        "league": 2,
+        "lat": 41.16,
+        "lon": 27.8,
+        "aliases": [
+          "Çorluspor",
+          "Çorlu 1947",
+          "Çorlu"
+        ]
+      },
+      {
+        "name": "İnegöl Kafkas SK",
+        "id": 4075511,
+        "league": 2,
+        "lat": 40.08,
+        "lon": 29.51,
+        "aliases": [
+          "İnegöl Kafkasspor",
+          "Kafkasspor",
+          "İnegöl Kafkas Gençlik",
+          "İnegöl Kafkas"
+        ]
+      },
+      {
+        "name": "Şanlıurfaspor",
+        "id": 4006630,
+        "league": 2,
+        "lat": 37.13,
+        "lon": 38.81,
+        "aliases": [
+          "Şanlıurfa"
+        ]
+      },
+      {
+        "name": "Erbaaspor",
+        "id": 4050755,
+        "league": 2,
+        "lat": 40.67,
+        "lon": 36.57,
+        "aliases": [
+          "Erbaa"
+        ]
+      },
+      {
+        "name": "Menemen FK",
+        "id": 4020664,
+        "league": 2,
+        "lat": 38.61,
+        "lon": 27.07,
+        "aliases": [
+          "Menemenspor",
+          "Menemen Belediyespor",
+          "Menemen"
+        ]
+      },
+      {
+        "name": "Sebat SK",
+        "id": 4075381,
+        "league": 2,
+        "lat": 41.02,
+        "lon": 39.57,
+        "aliases": [
+          "Sebat Gençlikspor",
+          "Sebatspor",
+          "Akçaabat Sebatspor",
+          "Sebat"
+        ]
+      },
+      {
+        "name": "Ankaraspor",
+        "id": 4002944,
+        "league": 2,
+        "lat": 40.073,
+        "lon": 32.608,
+        "aliases": [
+          "Osmanlıspor",
+          "Ankara"
+        ]
+      },
+      {
+        "name": "Isparta 32 SK",
+        "id": 4055705,
+        "league": 2,
+        "lat": 37.765,
+        "lon": 30.56,
+        "aliases": [
+          "Isparta 32 Spor",
+          "Ispartaspor",
+          "Isparta",
+          "Isparta 32"
+        ]
+      },
+      {
+        "name": "Somaspor",
+        "id": 4045418,
+        "league": 2,
+        "lat": 39.186,
+        "lon": 27.61,
+        "aliases": [
+          "Soma"
+        ]
+      },
+      {
+        "name": "68 Aksarayspor",
+        "id": 4054636,
+        "league": 2,
+        "lat": 38.37,
+        "lon": 34.02,
+        "aliases": [
+          "Aksarayspor",
+          "68 Aksaray Belediyespor",
+          "Aksaray"
+        ]
+      },
+      {
+        "name": "GMG Kastamonuspor",
+        "id": 4041553,
+        "league": 2,
+        "lat": 41.38,
+        "lon": 33.78,
+        "aliases": [
+          "Kastamonuspor",
+          "Kastamonu"
+        ]
+      },
+      {
+        "name": "Arnavutköy Belediyesi FSK",
+        "id": 4045493,
+        "league": 2,
+        "lat": 41.184,
+        "lon": 28.735,
+        "aliases": [
+          "Arnavutköy Belediyespor",
+          "Arnavutköy",
+          "Arnavutköy Belediyesi"
+        ]
+      },
+      {
+        "name": "Hatayspor",
+        "id": 4007775,
+        "league": 2,
+        "lat": 36.245,
+        "lon": 36.16,
+        "aliases": [
+          "Hatay"
+        ]
+      },
+      {
+        "name": "Adana Demirspor",
+        "id": 4003840,
+        "league": 2,
+        "lat": 37.054,
+        "lon": 35.347,
+        "aliases": [
+          "ADS",
+          "Adana Demir"
+        ]
+      },
+      {
+        "name": "52 Orduspor FK",
+        "id": 4045369,
+        "league": 2,
+        "lat": 40.98,
+        "lon": 37.93,
+        "aliases": [
+          "52 Ordu",
+          "52 Orduspor",
+          "Yeni Orduspor"
+        ]
+      },
+      {
+        "name": "Sakaryaspor",
+        "id": 4002463,
+        "league": 2,
+        "lat": 40.782,
+        "lon": 30.436,
+        "aliases": [
+          "Sakarya"
+        ]
+      },
+      {
+        "name": "24 Erzincanspor",
+        "id": 4037956,
+        "league": 2,
+        "lat": 39.748,
+        "lon": 39.484,
+        "aliases": [
+          "24 Erzincanspor",
+          "Erzincan",
+          "Erzincanspor"
+        ]
+      },
+      {
+        "name": "Adana 01 FK",
+        "id": 4083909,
+        "league": 2,
+        "lat": 37.01,
+        "lon": 35.32,
+        "aliases": [
+          "Adana 01",
+          "Adana 01 Futbol Kulübü"
+        ]
+      },
+      {
+        "name": "Ankara Demirspor",
+        "id": 4012524,
+        "league": 2,
+        "lat": 39.923,
+        "lon": 32.769,
+        "aliases": [
+          "Ankara Demir"
+        ]
+      },
+      {
+        "name": "Kahramanmaraş İstiklal Spor",
+        "id": 4099648,
+        "league": 2,
+        "lat": 37.58,
+        "lon": 36.93,
+        "aliases": [
+          "Kahramanmaraş İstiklal",
+          "İstiklalspor"
+        ]
+      },
+      {
+        "name": "1461 Trabzon FK",
+        "id": 4039869,
+        "league": 2,
+        "lat": 40.982,
+        "lon": 39.784,
+        "aliases": [
+          "1461 Trabzonspor",
+          "1461 Trabzon"
+        ]
+      },
+      {
+        "name": "Beyoğlu Yeni Çarşı FK",
+        "id": 4044281,
+        "league": 2,
+        "lat": 41.04,
+        "lon": 28.967,
+        "aliases": [
+          "Yeni Çarşı",
+          "Beyoğlu Yeni Çarşı Spor",
+          "Beyoğlu",
+          "Beyoğlu Yeni Çarşı"
+        ]
+      },
+      {
+        "name": "12 Bingöl Spor",
+        "id": 4045238,
+        "league": 2,
+        "lat": 38.884,
+        "lon": 40.497,
+        "aliases": [
+          "Bingölspor",
+          "Bingöl"
+        ]
+      },
+      {
+        "name": "Kütahyaspor FSK",
+        "id": 4012497,
+        "league": 2,
+        "lat": 39.42,
+        "lon": 29.99,
+        "aliases": [
+          "Kütahya",
+          "Kütahyaspor"
+        ]
+      },
+      {
+        "name": "Karacabey Belediye Spor",
+        "id": 4020699,
+        "league": 2,
+        "lat": 40.21,
+        "lon": 28.362,
+        "aliases": [
+          "Karacabeyspor",
+          "Karacabey"
+        ]
+      },
+      {
+        "name": "Fethiyespor",
+        "id": 4007088,
+        "league": 2,
+        "lat": 36.623,
+        "lon": 29.126,
+        "aliases": [
+          "Fethiye"
+        ]
+      },
+      {
+        "name": "MKE Ankaragücü",
+        "id": 4000868,
+        "league": 2,
+        "lat": 39.98,
+        "lon": 32.711,
+        "aliases": [
+          "Ankaragücü"
+        ]
+      },
+      {
+        "name": "Serik Spor",
+        "id": 4050845,
+        "league": 2,
+        "lat": 36.917,
+        "lon": 31.1,
+        "aliases": [
+          "Serik Belediyespor",
+          "Serik"
+        ]
+      },
+      {
+        "name": "Kırklarelispor",
+        "id": 4027603,
+        "league": 2,
+        "lat": 41.738,
+        "lon": 27.222,
+        "aliases": [
+          "Kırklareli"
+        ]
+      },
+      {
+        "name": "İnegölspor",
+        "id": 4002319,
+        "league": 2,
+        "lat": 40.079,
+        "lon": 29.513,
+        "aliases": [
+          "İnegöl"
+        ]
+      },
+      {
+        "name": "İskenderunspor",
+        "id": 4044277,
+        "league": 2,
+        "lat": 36.586,
+        "lon": 36.166,
+        "aliases": [
+          "İskenderun"
+        ]
+      },
+      {
+        "name": "Fatsa Belediyespor",
+        "id": 4022089,
+        "league": 3,
+        "lat": 41.033,
+        "lon": 37.5,
+        "aliases": [
+          "Fatsaspor",
+          "Fatsa"
+        ]
+      },
+      {
+        "name": "Pazarspor",
+        "id": 4009197,
+        "league": 3,
+        "lat": 41.18,
+        "lon": 40.89,
+        "aliases": [
+          "Pazar"
+        ]
+      },
+      {
+        "name": "Küçükçekmece Sinop Spor",
+        "id": 4083976,
+        "league": 3,
+        "lat": 41.003,
+        "lon": 28.79,
+        "aliases": [
+          "Küçükçekmece Sinopspor",
+          "Küçükçekmece"
+        ]
+      },
+      {
+        "name": "Düzcespor",
+        "id": 4020333,
+        "league": 3,
+        "lat": 40.843,
+        "lon": 31.155,
+        "aliases": [
+          "Düzce"
+        ]
+      },
+      {
+        "name": "Kartal Bulvar Kartalimen Spor",
+        "id": 4045738,
+        "league": 3,
+        "lat": 40.91,
+        "lon": 29.19,
+        "aliases": [
+          "Bulvarspor",
+          "Kartal Bulvarspor",
+          "Kartal Bulvar"
+        ]
+      },
+      {
+        "name": "Amasyaspor FK",
+        "id": 4037983,
+        "league": 3,
+        "lat": 40.65,
+        "lon": 35.827,
+        "aliases": [
+          "Amasyaspor 1968",
+          "Amasya",
+          "Amasyaspor"
+        ]
+      },
+      {
+        "name": "Karabük İdmanyurdu Spor",
+        "id": 4099649,
+        "league": 3,
+        "lat": 41.196,
+        "lon": 32.62,
+        "aliases": [
+          "Karabük İdman Yurdu",
+          "Karabük"
+        ]
+      },
+      {
+        "name": "İnkılap FSK",
+        "id": 4045027,
+        "league": 3,
+        "lat": 41.023,
+        "lon": 29.105,
+        "aliases": [
+          "İnkılapspor",
+          "İnkılap"
+        ]
+      },
+      {
+        "name": "Kdz.Ereğli 1980 SK",
+        "id": 4047833,
+        "league": 3,
+        "lat": 41.282,
+        "lon": 31.417,
+        "aliases": [
+          "Kdz Ereğli Belediyespor",
+          "Karadeniz Ereğli BSK",
+          "Ereğli",
+          "Ereğlispor",
+          "Kdz.Ereğli 1980"
+        ]
+      },
+      {
+        "name": "Orduspor 1967 SK",
+        "id": 4069593,
+        "league": 3,
+        "lat": 40.985,
+        "lon": 37.897,
+        "aliases": [
+          "Orduspor",
+          "Ordu 1967",
+          "Orduspor 1967"
+        ]
+      },
+      {
+        "name": "Galata SK",
+        "id": 4074559,
+        "league": 3,
+        "lat": 41.049,
+        "lon": 28.961,
+        "aliases": [
+          "Galata"
+        ]
+      },
+      {
+        "name": "Silivrispor",
+        "id": 4037974,
+        "league": 3,
+        "lat": 41.075,
+        "lon": 28.25,
+        "aliases": [
+          "Silivri"
+        ]
+      },
+      {
+        "name": "Zonguldak Spor FK",
+        "id": 4001515,
+        "league": 3,
+        "lat": 41.453,
+        "lon": 31.789,
+        "aliases": [
+          "Zonguldak Kömürspor",
+          "Zonguldak",
+          "Zonguldak Spor"
+        ]
+      },
+      {
+        "name": "Yalova FK 77 SK",
+        "id": 4107563,
+        "league": 3,
+        "lat": 40.658,
+        "lon": 29.273,
+        "aliases": [
+          "Yalova FK",
+          "Yalova",
+          "Yalova Yeşilovaspor",
+          "Yalova FK 77"
+        ]
+      },
+      {
+        "name": "Tokat Belediye SK",
+        "id": 4099680,
+        "league": 3,
+        "lat": 40.316,
+        "lon": 36.548,
+        "aliases": [
+          "Tokatspor",
+          "Tokat Belediye Plevnespor",
+          "Tokat Belediyespor",
+          "Tokat",
+          "Tokat Belediye"
+        ]
+      },
+      {
+        "name": "Beykoz Anadolu Spor",
+        "id": 4039805,
+        "league": 3,
+        "lat": 41.124,
+        "lon": 29.096,
+        "aliases": [
+          "Beykoz Anadolu",
+          "Beykoz Anadoluspor"
+        ]
+      },
+      {
+        "name": "Gölcükspor",
+        "id": 4002751,
+        "league": 3,
+        "lat": 40.718,
+        "lon": 29.82,
+        "aliases": [
+          "Gölcük"
+        ]
+      },
+      {
+        "name": "Büyükçekmece Gücü FK",
+        "id": 4014933,
+        "league": 3,
+        "lat": 41.024,
+        "lon": 28.581,
+        "aliases": [
+          "Beykoz İshaklıspor",
+          "Büyükçekmece",
+          "Büyükçekmece Gücü"
+        ]
+      },
+      {
+        "name": "Eskişehirspor",
+        "id": 4000825,
+        "league": 3,
+        "lat": 39.762,
+        "lon": 30.423,
+        "aliases": [
+          "Eskişehir"
+        ]
+      },
+      {
+        "name": "Etimesgut SK",
+        "id": 4044290,
+        "league": 3,
+        "lat": 39.96,
+        "lon": 32.67,
+        "aliases": [
+          "Etimesgut Belediyespor",
+          "Etimesgut"
+        ]
+      },
+      {
+        "name": "Balıkesirspor",
+        "id": 4020698,
+        "league": 3,
+        "lat": 39.644,
+        "lon": 27.886,
+        "aliases": [
+          "Balıkesir"
+        ]
+      },
+      {
+        "name": "Gemlik Sümerbey FSK",
+        "id": 4083917,
+        "league": 3,
+        "lat": 40.43,
+        "lon": 29.155,
+        "aliases": [
+          "Gemlik Sümerbey",
+          "Bursa Nilüfer FK",
+          "Nilüfer Belediye",
+          "Nilüfer FK",
+          "Gemlik"
+        ]
+      },
+      {
+        "name": "Eskişehir Anadolu Spor FK",
+        "id": 4048569,
+        "league": 3,
+        "lat": 39.79,
+        "lon": 30.497,
+        "aliases": [
+          "Eskişehir Anadolu",
+          "Anadolu Üniversitesi",
+          "Anadolu Üniversitesispor",
+          "Eskişehir Anadolu Spor"
+        ]
+      },
+      {
+        "name": "Karşıyaka",
+        "id": 4002330,
+        "league": 3,
+        "lat": 38.461,
+        "lon": 27.113
+      },
+      {
+        "name": "Ayvalıkgücü Belediyespor",
+        "id": 4039798,
+        "league": 3,
+        "lat": 39.318,
+        "lon": 26.698,
+        "aliases": [
+          "Ayvalıkgücü",
+          "Ayvalık"
+        ]
+      },
+      {
+        "name": "Bigaspor",
+        "id": 4043700,
+        "league": 3,
+        "lat": 40.228,
+        "lon": 27.24,
+        "aliases": [
+          "Biga"
+        ]
+      },
+      {
+        "name": "Bursa Yıldırım SK",
+        "id": 4069493,
+        "league": 3,
+        "lat": 40.188,
+        "lon": 29.1,
+        "aliases": [
+          "Bursa Yıldırımspor",
+          "Yıldırımspor",
+          "Bursa Yıldırım"
+        ]
+      },
+      {
+        "name": "Gaziemir GOG Spor",
+        "id": 4089159,
+        "league": 3,
+        "lat": 38.322,
+        "lon": 27.13,
+        "aliases": [
+          "Gaziemirspor",
+          "Gaziemir",
+          "Gaziemir GOG"
+        ]
+      },
+      {
+        "name": "Altay SK",
+        "id": 4002375,
+        "league": 3,
+        "lat": 38.44,
+        "lon": 27.167,
+        "aliases": [
+          "Altay"
+        ]
+      },
+      {
+        "name": "Söke 1970 SK",
+        "id": 4079085,
+        "league": 3,
+        "lat": 37.75,
+        "lon": 27.41,
+        "aliases": [
+          "Sökespor",
+          "Söke",
+          "Söke 1970"
+        ]
+      },
+      {
+        "name": "Bucaspor 1928",
+        "id": 4044286,
+        "league": 3,
+        "lat": 38.39,
+        "lon": 27.18,
+        "aliases": [
+          "Bucaspor",
+          "Buca"
+        ]
+      },
+      {
+        "name": "Kepez Spor Futbol",
+        "id": 4031787,
+        "league": 3,
+        "lat": 36.935,
+        "lon": 30.684,
+        "aliases": [
+          "Kepezspor",
+          "Kepez",
+          "Kepez Belediyespor"
+        ]
+      },
+      {
+        "name": "Denizli İdmanyurdu 1959 SK",
+        "id": 4066738,
+        "league": 3,
+        "lat": 37.771,
+        "lon": 29.084,
+        "aliases": [
+          "Denizli İdmanyurdu",
+          "Denizli İY Güreller",
+          "Denizli İYG",
+          "Denizli İdmanyurdu 1959"
+        ]
+      },
+      {
+        "name": "Alanya 1221 FSK",
+        "id": 4070142,
+        "league": 3,
+        "lat": 36.548,
+        "lon": 32,
+        "aliases": [
+          "Alanya 1221",
+          "1221 Alanya"
+        ]
+      },
+      {
+        "name": "Uşak Spor",
+        "id": 4037978,
+        "league": 3,
+        "lat": 38.67,
+        "lon": 29.41,
+        "aliases": [
+          "Uşakspor",
+          "Uşak"
+        ]
+      },
+      {
+        "name": "1922 Akşehir SK",
+        "id": 4099652,
+        "league": 3,
+        "lat": 38.356,
+        "lon": 31.417,
+        "aliases": [
+          "Akşehirspor",
+          "Akşehir",
+          "1922 Akşehirspor",
+          "1922 Akşehir"
+        ]
+      },
+      {
+        "name": "Malatya Yeşilyurt SK",
+        "id": 4050820,
+        "league": 3,
+        "lat": 38.345,
+        "lon": 38.28,
+        "aliases": [
+          "Yeşilyurt Belediyespor",
+          "Malatya Yeşilyurtspor",
+          "Yeşilyurtspor",
+          "Malatya Yeşilyurt"
+        ]
+      },
+      {
+        "name": "Erciyes 38 FSK",
+        "id": 4044352,
+        "league": 3,
+        "lat": 38.73,
+        "lon": 35.46,
+        "aliases": [
+          "Erciyes 38",
+          "Erciyes 38 FK",
+          "Talasgücü Belediyespor"
+        ]
+      },
+      {
+        "name": "Niğde Belediyesi Spor",
+        "id": 4084002,
+        "league": 3,
+        "lat": 37.968,
+        "lon": 34.681,
+        "aliases": [
+          "Niğde Belediyespor",
+          "Niğde Belediyesi",
+          "Niğde",
+          "Niğdespor"
+        ]
+      },
+      {
+        "name": "Kırşehir FSK",
+        "id": 4041556,
+        "league": 3,
+        "lat": 39.145,
+        "lon": 34.16,
+        "aliases": [
+          "Kırşehir FK",
+          "Kırşehirspor",
+          "Kırşehir Belediyespor",
+          "Kırşehir"
+        ]
+      },
+      {
+        "name": "Bitlis 1916 FSK",
+        "id": 4050907,
+        "league": 3,
+        "lat": 38.402,
+        "lon": 42.111,
+        "aliases": [
+          "Bitlis 1916",
+          "Bitlis Özgüzelderespor",
+          "Bitlis"
+        ]
+      },
+      {
+        "name": "Karaköprü Belediye Spor",
+        "id": 4050821,
+        "league": 3,
+        "lat": 37.22,
+        "lon": 38.8,
+        "aliases": [
+          "Karaköprü"
+        ]
+      },
+      {
+        "name": "Mazıdağı Fosfat Spor",
+        "id": 4085234,
+        "league": 3,
+        "lat": 37.48,
+        "lon": 40.49,
+        "aliases": [
+          "Mazıdağı Fosfatspor",
+          "Mazıdağı"
+        ]
+      },
+      {
+        "name": "Yeni Mersin İdmanyurdu",
+        "id": 4069486,
+        "league": 3,
+        "lat": 36.8,
+        "lon": 34.54,
+        "aliases": [
+          "Yeni Mersin İY",
+          "Mersin İdmanyurdu",
+          "Yeni Mersin"
+        ]
+      },
+      {
+        "name": "Kırıkkale FK Spor Kulübü",
+        "id": 4050349,
+        "league": 3,
+        "lat": 39.848,
+        "lon": 33.51,
+        "aliases": [
+          "Kırıkkale FK",
+          "Kırıkkale",
+          "Kırıkkale Büyük Anadolu",
+          "Kırıkkalespor"
+        ]
+      },
+      {
+        "name": "Osmaniyespor FK",
+        "id": 4041552,
+        "league": 3,
+        "lat": 37.073,
+        "lon": 36.246,
+        "aliases": [
+          "Osmaniyespor",
+          "Osmaniye"
+        ]
+      },
+      {
+        "name": "Adana Adaletgücü Spor",
+        "id": 4119445,
+        "league": 3,
+        "lat": 36.99,
+        "lon": 35.343,
+        "aliases": [
+          "Adana Adaletgücü",
+          "Adaletgücü"
+        ]
+      },
+      {
+        "name": "Ağrı 1970 SK",
+        "id": 4055732,
+        "league": 3,
+        "lat": 39.721,
+        "lon": 43.052,
+        "aliases": [
+          "Ağrıspor",
+          "Ağrı",
+          "Ağrı 1970 Spor",
+          "Ağrı 1970"
+        ]
+      },
+      {
+        "name": "Yozgat Belediyesi Bozok Spor",
+        "id": 4099693,
+        "league": 3,
+        "lat": 39.82,
+        "lon": 34.81,
+        "aliases": [
+          "Yozgat Bozokspor",
+          "Yozgat Bozok",
+          "Bozokspor",
+          "Yozgat"
+        ]
+      },
+      {
+        "name": "1964 Silifke SK",
+        "id": 4050614,
+        "league": 3,
+        "lat": 36.377,
+        "lon": 33.937,
+        "aliases": [
+          "Silifke Belediyespor",
+          "Silifke",
+          "Silifkespor",
+          "1964 Silifke"
+        ]
+      },
+      {
+        "name": "Diyarbekir Spor",
+        "id": 4039807,
+        "league": 3,
+        "lat": 37.922,
+        "lon": 40.205,
+        "aliases": [
+          "Diyarbekirspor",
+          "Diyarbekir"
+        ]
+      },
+      {
+        "name": "Karaman FK",
+        "id": 4037962,
+        "league": 3,
+        "lat": 37.18,
+        "lon": 33.23,
+        "aliases": [
+          "Karaman",
+          "Karamanspor"
+        ]
+      },
+      {
+        "name": "Adanaspor",
+        "id": 4000006,
+        "league": 3,
+        "lat": 37.054,
+        "lon": 35.347,
+        "aliases": [
+          "Adana"
+        ]
+      },
+      {
+        "name": "Yeni Malatyaspor",
+        "id": 4019789,
+        "league": 3,
+        "lat": 38.34,
+        "lon": 38.43
+      }
+    ]
+  }
+}
