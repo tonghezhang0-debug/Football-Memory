@@ -187,10 +187,13 @@
     opacity: 0;
   }
 }
-.liveMap,
+/* MapLibre's relative positioning can load after the homepage preview CSS. */
+#map .liveMap,
 #map .liveOverlay {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
 }
 #map .liveOverlay {
   pointer-events: none;
