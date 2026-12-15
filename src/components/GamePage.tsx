@@ -35,7 +35,6 @@ export default function GamePage({
   routes?: RoutesFeatureCollection
   callout?: React.ReactNode
   custom?: {
-    tierOption?: { label: string; toggle: () => void }
     renderMap: (props: {
       found: number[]
       hoveredId: number | null
@@ -515,7 +514,6 @@ export default function GamePage({
               idMap={idMap}
             />
             <MenuComponent
-              tierOption={custom?.tierOption}
               onReset={onReset}
               hideLabels={hideLabels}
               setHideLabels={setHideLabels}

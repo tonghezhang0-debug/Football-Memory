@@ -9,12 +9,10 @@ import { useConfig } from '@/lib/configContext'
 import useTranslation from '@/hooks/useTranslation'
 
 export default function MenuComponent({
-  tierOption,
   onReset,
   setHideLabels,
   hideLabels,
 }: {
-  tierOption?: { label: string; toggle: () => void }
   onReset: () => void
   hideLabels: boolean
   setHideLabels: (hide: boolean) => void
@@ -71,21 +69,6 @@ export default function MenuComponent({
                 </button>
               )}
             </Menu.Item>
-            {tierOption && (
-              <Menu.Item>
-                {({ active }) => (
-                  <button
-                    className={classNames(
-                      active ? 'bg-gray-100 text-gray-900' : 'text-gray-700',
-                      'block w-full px-4 py-2 text-left text-sm',
-                    )}
-                    onClick={tierOption.toggle}
-                  >
-                    {tierOption.label}
-                  </button>
-                )}
-              </Menu.Item>
-            )}
             <Menu.Item>
               {({ active }) => {
                 return (

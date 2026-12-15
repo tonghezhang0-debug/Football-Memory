@@ -7,7 +7,6 @@ import {
   useRef,
   useState,
 } from 'react'
-import { useLocalStorageValue } from '@react-hookz/web'
 import GamePage from '@/components/GamePage'
 import Provider from '@/lib/configContext'
 import type { Config, DataFeatureCollection } from '@/lib/types'
@@ -35,19 +34,10 @@ type MapProps = {
 }
 
 export default function GameBoard({ country }: { country: Country }) {
-  const { value: proOnly, set: setProOnly } = useLocalStorageValue<boolean>(
-    'football:spain:pro-only',
-    { defaultValue: false, initializeWithValue: false },
-  )
   const renderer = useRef<MapHandle>(null)
   const { config, fc, custom } = useMemo(() => {
     const roster = data[country]
-    const { name } = roster
-    const limited = country === 'spain' && proOnly
-    const clubs: Club[] = limited
-      ? roster.clubs.filter((c) => c.league < 2)
-      : roster.clubs
-    const leagues = limited ? roster.leagues.slice(0, 2) : roster.leagues
+    const { name, clubs, leagues } = roster
     const matches = answers(clubs)
     const config: Config = {
       LOCALE: 'football',
@@ -96,15 +86,6 @@ export default function GameBoard({ country }: { country: Country }) {
       })),
     }
     const custom = {
-      tierOption:
-        country === 'spain'
-          ? {
-              label: limited
-                ? 'Include Primera Federación'
-                : 'Professional tiers only',
-              toggle: () => setProOnly(!limited),
-            }
-          : undefined,
       renderMap: (props: Omit<MapProps, 'clubs'>) => (
         <FootballMap
           key={leagues.length}
@@ -118,7 +99,7 @@ export default function GameBoard({ country }: { country: Country }) {
         renderer.current?.locate(id, guess),
     }
     return { config, fc, custom }
-  }, [country, proOnly, setProOnly])
+  }, [country])
   return (
     <Provider value={config}>
       <GamePage fc={fc} custom={custom} />
