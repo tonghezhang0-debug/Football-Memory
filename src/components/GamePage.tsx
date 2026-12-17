@@ -488,9 +488,34 @@ export default function GamePage({
         >
           {custom?.renderMap({ found, hoveredId, setHoveredId, hideLabels })}
         </div>
+        {custom && (
+          <a
+            href="/"
+            aria-label="Back to home"
+            title="Back to home"
+            className="absolute left-3 top-4 z-20 flex h-11 w-11 items-center justify-center rounded-full bg-white text-zinc-600 shadow-lg transition-colors hover:text-black focus-visible:ring-2 focus-visible:ring-zinc-800 sm:left-5 sm:top-5"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 12H4m7-7-7 7 7 7" />
+            </svg>
+          </a>
+        )}
         <div className="absolute top-4 h-12 w-96 max-w-full px-1 lg:top-32">
           <FoundSummary
-            className="mb-4 rounded-lg bg-white p-4 shadow-md lg:hidden"
+            className={
+              (custom ? 'ml-16 min-[520px]:ml-0 ' : '') +
+              'mb-4 rounded-lg bg-white p-4 shadow-md lg:hidden'
+            }
             foundProportion={foundProportion}
             foundStationsPerLine={foundStationsPerLine}
             stationsPerLine={stationsPerLine}
