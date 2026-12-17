@@ -71,7 +71,7 @@ export function MapArt({
   clubs: Club[]
   view: View
   found?: number[]
-  active?: Map<number, number>
+  active?: Map<number, number[]>
   replay?: (id: number) => void
   finish?: (id: number, token: number) => void
   highlight?: number
@@ -121,7 +121,7 @@ export function MapArt({
         />
       )}
       {points.map(({ x: px, y: py, club: c }) => {
-        const token = active?.get(c.id)
+        const tokens = active?.get(c.id)
         const done = found.includes(c.id),
           selected = highlight === c.id
         return (
@@ -134,7 +134,7 @@ export function MapArt({
               left: live ? undefined : px - x * scale,
               top: live ? undefined : py - y * scale,
               color: colors[c.league],
-              zIndex: token !== undefined ? 5 : selected ? 4 : done ? 2 : 1,
+              zIndex: tokens?.length ? 5 : selected ? 4 : done ? 2 : 1,
             }}
             role={done ? 'button' : undefined}
             tabIndex={done ? 0 : undefined}
@@ -155,7 +155,7 @@ export function MapArt({
             onMouseLeave={() => hover?.()}
           >
             {done && !hideLabels && <span className="pinLabel">{c.name}</span>}
-            {token !== undefined && (
+            {tokens?.map((token) => (
               <div
                 key={token}
                 className="spirit"
@@ -175,7 +175,7 @@ export function MapArt({
                 <i />
                 <i />
               </div>
-            )}
+            ))}
           </div>
         )
       })}

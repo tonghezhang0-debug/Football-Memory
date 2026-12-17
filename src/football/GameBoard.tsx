@@ -112,7 +112,7 @@ const FootballMap = forwardRef<MapHandle, MapProps>(function FootballMap(
   ref,
 ) {
   const { container, map: live } = useOpenFreeMap(clubs)
-  const [active, setActive] = useState(new Map<number, number>())
+  const [active, setActive] = useState(new Map<number, number[]>())
   const [view, setView] = useState<View>()
   const map = useRef<HTMLDivElement>(null)
 
@@ -120,13 +120,16 @@ const FootballMap = forwardRef<MapHandle, MapProps>(function FootballMap(
   const sequence = useRef(0)
   function emitBadge(id: number) {
     const token = ++sequence.current
-    setActive((previous) => new Map(previous).set(id, token))
+    setActive((previous) =>
+      new Map(previous).set(id, [...(previous.get(id) ?? []), token]),
+    )
   }
   function finishBadge(id: number, token: number) {
     setActive((previous) => {
-      if (previous.get(id) !== token) return previous
+      const remaining = previous.get(id)?.filter((value) => value !== token)
       const next = new Map(previous)
-      next.delete(id)
+      if (remaining?.length) next.set(id, remaining)
+      else next.delete(id)
       return next
     })
   }
