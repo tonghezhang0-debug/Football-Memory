@@ -5,7 +5,7 @@ import { addAnswer, saveKey } from '../src/football/progress.mjs'
 const roster = JSON.parse(readFileSync('src/football/clubs.json', 'utf8'))
 const storage = new Map()
 const browser = { getItem: (key) => storage.get(key) ?? null }
-for (const country of ['england', 'scotland', 'germany', 'spain', 'italy', 'france', 'turkiye']) {
+for (const country of ['england', 'scotland', 'germany', 'spain', 'italy', 'france', 'turkiye','usa','china']) {
   const ids = roster[country].clubs.map(c => c.id)
   assert.equal(new Set(ids).size, ids.length)
   const oldKey = 'football:2026-27:' + country
@@ -23,4 +23,4 @@ for (const country of ['england', 'scotland', 'germany', 'spain', 'italy', 'fran
   storage.set(key, '[]')
   assert.deepEqual(updated.addAnswer(key, ids[2], old, browser), [ids[2]])
 }
-console.log('Save compatibility passed for all seven countries')
+console.log('Save compatibility passed for all nine countries')

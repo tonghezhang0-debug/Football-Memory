@@ -11,7 +11,9 @@ export function fit(
   height: number,
   preview = false,
 ): View {
-  const points = clubs.filter((c) => !preview || c.lat > 30).map(project)
+  const points = clubs
+    .filter((c) => !preview || c.lat > 30 || Math.abs(c.lon) > 60)
+    .map(project)
   const xs = points.map((p) => p.x),
     ys = points.map((p) => p.y)
   const left = Math.min(...xs),
@@ -80,6 +82,10 @@ export function MapArt({
   preview?: boolean
 }) {
   const { x, y, scale } = view
+  const region =
+    clubs[0].lon < -60 ? 'america' : clubs[0].lon > 60 ? 'asia' : 'europe'
+  const west = region === 'america' ? -155 : region === 'asia' ? 55 : -30
+  const europe = region === 'europe'
   const layer = useRef<HTMLDivElement>(null)
   const points = useMemo(
     () => spread(clubs, scale, preview ? 10 : 15),
@@ -113,10 +119,11 @@ export function MapArt({
         <div
           className="terrain"
           style={{
-            left: (-30 - x) * scale,
-            top: (-108.5 - y) * scale,
-            width: 80 * scale,
-            height: 80.6 * scale,
+            backgroundImage: 'url(/' + region + '.svg)',
+            left: (west - x) * scale,
+            top: ((europe ? -108.5 : -116.25) - y) * scale,
+            width: (europe ? 80 : 120) * scale,
+            height: (europe ? 80.6 : 116.25) * scale,
           }}
         />
       )}

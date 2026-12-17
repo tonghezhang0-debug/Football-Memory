@@ -11,7 +11,14 @@ import CityCard from './CityCard'
 
 const cities = countries.map((country) => ({
   name: data[country].name,
-  aliases: country === 'turkiye' ? ['turkey', 'turkiye'] : [],
+  aliases:
+    country === 'turkiye'
+      ? ['turkey', 'turkiye']
+      : country === 'usa'
+      ? ['us', 'usa', 'america', 'united states of america']
+      : country === 'china'
+      ? ['中国', 'prc']
+      : [],
   link: '/play/' + country,
   preview: <Preview country={country} />,
 }))

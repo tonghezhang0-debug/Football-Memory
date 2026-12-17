@@ -4349,5 +4349,981 @@
         "lon": 38.43
       }
     ]
+  },
+  "usa": {
+    "name": "United States",
+    "leagues": [
+      "MLS"
+    ],
+    "clubs": [
+      {
+        "name": "Nashville SC",
+        "id": 6915807,
+        "league": 0,
+        "lat": 36.130239005,
+        "lon": -86.765556,
+        "stadium": "GEODIS Park",
+        "aliases": [
+          "Nashville"
+        ]
+      },
+      {
+        "name": "Inter Miami CF",
+        "id": 6960720,
+        "league": 0,
+        "lat": 25.792775779,
+        "lon": -80.259473606,
+        "stadium": "Nu Stadium",
+        "aliases": [
+          "Miami"
+        ]
+      },
+      {
+        "name": "New England Revolution",
+        "id": 6006580,
+        "league": 0,
+        "lat": 42.091296172,
+        "lon": -71.264045835,
+        "stadium": "Gillette Stadium",
+        "aliases": [
+          "Revs",
+          "New England"
+        ]
+      },
+      {
+        "name": "Chicago Fire FC",
+        "id": 6006397,
+        "league": 0,
+        "lat": 41.862310034,
+        "lon": -87.6166749,
+        "stadium": "Soldier Field",
+        "aliases": [
+          "Chicago"
+        ]
+      },
+      {
+        "name": "Charlotte FC",
+        "id": 7323940,
+        "league": 0,
+        "lat": 35.225823124,
+        "lon": -80.852873325,
+        "stadium": "Bank of America Stadium",
+        "aliases": []
+      },
+      {
+        "name": "Philadelphia Union",
+        "id": 6191716,
+        "league": 0,
+        "lat": 39.832680171,
+        "lon": -75.37881732,
+        "stadium": "Subaru Park",
+        "aliases": [
+          "Philadelphia",
+          "Philly"
+        ]
+      },
+      {
+        "name": "Columbus Crew",
+        "id": 6006001,
+        "league": 0,
+        "lat": 39.968452368,
+        "lon": -83.017099203,
+        "stadium": "ScottsMiracle-Gro Field",
+        "aliases": [
+          "Columbus"
+        ]
+      },
+      {
+        "name": "Orlando City",
+        "id": 6267810,
+        "league": 0,
+        "lat": 28.541117637,
+        "lon": -81.389311068,
+        "stadium": "Inter.co Stadium",
+        "aliases": []
+      },
+      {
+        "name": "FC Cincinnati",
+        "id": 6722265,
+        "league": 0,
+        "lat": 39.111095463,
+        "lon": -84.522244462,
+        "stadium": "TQL Stadium",
+        "aliases": []
+      },
+      {
+        "name": "Red Bull New York",
+        "id": 6006514,
+        "league": 0,
+        "lat": 40.736876521,
+        "lon": -74.150225111,
+        "stadium": "Sports Illustrated Stadium",
+        "aliases": [
+          "NYRB",
+          "RBNY",
+          "New York Red Bulls",
+          "New York Red Bull"
+        ]
+      },
+      {
+        "name": "New York City FC",
+        "id": 6546238,
+        "league": 0,
+        "lat": 40.829685963,
+        "lon": -73.926202655,
+        "stadium": "Yankee Stadium",
+        "aliases": [
+          "NYCFC"
+        ]
+      },
+      {
+        "name": "Toronto FC",
+        "id": 6056453,
+        "league": 0,
+        "lat": 43.633205971,
+        "lon": -79.41855669,
+        "stadium": "BMO Field",
+        "aliases": []
+      },
+      {
+        "name": "Atlanta United",
+        "id": 6773958,
+        "league": 0,
+        "lat": 33.755406175,
+        "lon": -84.401075263,
+        "stadium": "Mercedes-Benz Stadium",
+        "aliases": [
+          "Atlanta"
+        ]
+      },
+      {
+        "name": "DC United",
+        "id": 6006602,
+        "league": 0,
+        "lat": 38.8688021,
+        "lon": -77.012888,
+        "stadium": "Audi Field",
+        "aliases": []
+      },
+      {
+        "name": "CF Montréal",
+        "id": 6161195,
+        "league": 0,
+        "lat": 45.563072404,
+        "lon": -73.552683592,
+        "stadium": "Stade Saputo",
+        "aliases": []
+      },
+      {
+        "name": "Vancouver Whitecaps",
+        "id": 6307691,
+        "league": 0,
+        "lat": 49.276722797,
+        "lon": -123.112031221,
+        "stadium": "BC Place",
+        "aliases": [
+          "Vancouver"
+        ]
+      },
+      {
+        "name": "FC Dallas",
+        "id": 6006399,
+        "league": 0,
+        "lat": 33.154336013,
+        "lon": -96.83514297,
+        "stadium": "Toyota Stadium",
+        "aliases": []
+      },
+      {
+        "name": "St. Louis City",
+        "id": 7427963,
+        "league": 0,
+        "lat": 38.631224309,
+        "lon": -90.210496328,
+        "stadium": "Energizer Park",
+        "aliases": []
+      },
+      {
+        "name": "San Jose Earthquakes",
+        "id": 6006603,
+        "league": 0,
+        "lat": 37.351179292,
+        "lon": -121.924619026,
+        "stadium": "PayPal Park",
+        "aliases": [
+          "San Jose",
+          "Quakes"
+        ]
+      },
+      {
+        "name": "Houston Dynamo FC",
+        "id": 6008259,
+        "league": 0,
+        "lat": 29.752239718,
+        "lon": -95.352178542,
+        "stadium": "Shell Energy Stadium",
+        "aliases": [
+          "Houston"
+        ]
+      },
+      {
+        "name": "Los Angeles FC",
+        "id": 6867280,
+        "league": 0,
+        "lat": 34.012768788,
+        "lon": -118.2845485,
+        "stadium": "BMO Stadium",
+        "aliases": [
+          "LAFC"
+        ]
+      },
+      {
+        "name": "Portland Timbers",
+        "id": 6307690,
+        "league": 0,
+        "lat": 45.521411267,
+        "lon": -122.691750526,
+        "stadium": "Providence Park",
+        "aliases": [
+          "Portland"
+        ]
+      },
+      {
+        "name": "Seattle Sounders FC",
+        "id": 6130394,
+        "league": 0,
+        "lat": 47.595163157,
+        "lon": -122.33163178,
+        "stadium": "Lumen Field",
+        "aliases": [
+          "Seattle"
+        ]
+      },
+      {
+        "name": "Real Salt Lake",
+        "id": 6006606,
+        "league": 0,
+        "lat": 40.582817306,
+        "lon": -111.893584728,
+        "stadium": "America First Field",
+        "aliases": [
+          "RSL"
+        ]
+      },
+      {
+        "name": "Minnesota United",
+        "id": 6207242,
+        "league": 0,
+        "lat": 44.953127965,
+        "lon": -93.164766323,
+        "stadium": "Allianz Field",
+        "aliases": [
+          "Minnesota"
+        ]
+      },
+      {
+        "name": "LA Galaxy",
+        "id": 6006637,
+        "league": 0,
+        "lat": 33.864335519,
+        "lon": -118.261079192,
+        "stadium": "Dignity Health Sports Park",
+        "aliases": [
+          "Los Angeles Galaxy",
+          "Galaxy"
+        ]
+      },
+      {
+        "name": "Colorado Rapids",
+        "id": 6008314,
+        "league": 0,
+        "lat": 39.80567609,
+        "lon": -104.891806841,
+        "stadium": "Dick's Sporting Goods Park",
+        "aliases": [
+          "Colorado"
+        ]
+      },
+      {
+        "name": "San Diego FC",
+        "id": 7701119,
+        "league": 0,
+        "lat": 32.784128304,
+        "lon": -117.122436033,
+        "stadium": "Snapdragon Stadium",
+        "aliases": []
+      },
+      {
+        "name": "Austin FC",
+        "id": 7218886,
+        "league": 0,
+        "lat": 30.387726609,
+        "lon": -97.719504563,
+        "stadium": "Q2 Stadium",
+        "aliases": []
+      },
+      {
+        "name": "Sporting Kansas City",
+        "id": 6006604,
+        "league": 0,
+        "lat": 39.121599889,
+        "lon": -94.823191166,
+        "stadium": "Sporting Park",
+        "aliases": [
+          "SKC",
+          "Sporting KC",
+          "Kansas City"
+        ]
+      }
+    ]
+  },
+  "china": {
+    "name": "China",
+    "leagues": [
+      "Chinese Super League",
+      "China League One",
+      "China League Two"
+    ],
+    "clubs": [
+      {
+        "name": "Dalian Yingbo",
+        "id": 7477043,
+        "league": 0,
+        "lat": 38.951329331,
+        "lon": 121.61987663,
+        "stadium": "Dalian Suoyuwan Football Stadium",
+        "aliases": [
+          "大连英博"
+        ]
+      },
+      {
+        "name": "Chengdu Rongcheng FC",
+        "id": 6737052,
+        "league": 0,
+        "lat": 30.769234291,
+        "lon": 104.075810728,
+        "stadium": "Wuliangye Sports Center Stadium",
+        "aliases": [
+          "成都蓉城"
+        ]
+      },
+      {
+        "name": "Beijing Guoan",
+        "id": 6004177,
+        "league": 0,
+        "lat": 39.929521497,
+        "lon": 116.441001892,
+        "stadium": "Workers' Stadium",
+        "aliases": [
+          "北京国安"
+        ]
+      },
+      {
+        "name": "Shandong Taishan",
+        "id": 6008623,
+        "league": 0,
+        "lat": 36.656249565,
+        "lon": 117.110180855,
+        "stadium": "Jinan Olympic Sports Center",
+        "aliases": [
+          "山东泰山"
+        ]
+      },
+      {
+        "name": "Shanghai Port",
+        "id": 6198616,
+        "league": 0,
+        "lat": 31.240638413,
+        "lon": 121.607021365,
+        "stadium": "SAIC Motor Pudong Arena",
+        "aliases": [
+          "Shanghai SIPG",
+          "上海海港"
+        ]
+      },
+      {
+        "name": "Yunnan Yukun",
+        "id": 7477056,
+        "league": 0,
+        "lat": 24.394526159,
+        "lon": 102.581064043,
+        "stadium": "Yuxi Plateau Sports Center Stadium",
+        "aliases": [
+          "云南玉昆"
+        ]
+      },
+      {
+        "name": "Shanghai Shenhua",
+        "id": 6006628,
+        "league": 0,
+        "lat": 31.183333308,
+        "lon": 121.437576413,
+        "stadium": "Shanghai Stadium",
+        "aliases": [
+          "上海申花"
+        ]
+      },
+      {
+        "name": "Qingdao West Coast",
+        "id": 7283248,
+        "league": 0,
+        "lat": 35.795573845,
+        "lon": 120.025552485,
+        "stadium": "Qingdao West Coast University City Stadium",
+        "aliases": [
+          "青岛西海岸"
+        ]
+      },
+      {
+        "name": "Zhejiang Professional",
+        "id": 6051443,
+        "league": 0,
+        "lat": 30.268324594,
+        "lon": 120.128856897,
+        "stadium": "Huanglong Sports Centre",
+        "aliases": [
+          "浙江",
+          "Zhejiang",
+          "Zhejiang FC",
+          "浙江队"
+        ]
+      },
+      {
+        "name": "Chongqing Tongliang Long",
+        "id": 7477050,
+        "league": 0,
+        "lat": 29.707434033,
+        "lon": 106.795788297,
+        "stadium": "Chongqing Longxing Football Stadium",
+        "aliases": [
+          "重庆铜梁龙"
+        ]
+      },
+      {
+        "name": "Shenzhen Peng City",
+        "id": 6930027,
+        "league": 0,
+        "lat": 22.556,
+        "lon": 114.091,
+        "stadium": "Shenzhen Stadium",
+        "aliases": [
+          "Shenzhen Xinpengcheng",
+          "深圳新鹏城"
+        ]
+      },
+      {
+        "name": "Tianjin Jinmen Tiger",
+        "id": 6004189,
+        "league": 0,
+        "lat": 39.030440036,
+        "lon": 117.718983293,
+        "stadium": "TEDA Football Stadium",
+        "aliases": [
+          "天津津门虎"
+        ]
+      },
+      {
+        "name": "Liaoning Tieren",
+        "id": 6737054,
+        "league": 0,
+        "lat": 41.809104427,
+        "lon": 123.320615888,
+        "stadium": "Tiexi New District Sports Center",
+        "aliases": [
+          "辽宁铁人"
+        ]
+      },
+      {
+        "name": "Henan FC",
+        "id": 6051442,
+        "league": 0,
+        "lat": 34.716636809,
+        "lon": 113.725351095,
+        "stadium": "Zhengzhou Hanghai Stadium",
+        "aliases": [
+          "河南",
+          "河南队"
+        ]
+      },
+      {
+        "name": "Wuhan Three Towns",
+        "id": 7029687,
+        "league": 0,
+        "lat": 30.502479632,
+        "lon": 114.166225791,
+        "stadium": "Wuhan Sports Center Stadium",
+        "aliases": [
+          "武汉三镇"
+        ]
+      },
+      {
+        "name": "Qingdao Hainiu",
+        "id": 6004183,
+        "league": 0,
+        "lat": 36.281636066,
+        "lon": 120.409706307,
+        "stadium": "Qingdao Youth Football Stadium",
+        "aliases": [
+          "青岛海牛"
+        ]
+      },
+      {
+        "name": "Guangdong GZ-Power",
+        "id": 7623678,
+        "league": 1,
+        "lat": 23.139171172,
+        "lon": 113.26082468,
+        "stadium": "Yuexiushan Stadium",
+        "aliases": [
+          "Guangdong Guangzhou Power",
+          "Guangzhou Power",
+          "广东广州豹"
+        ]
+      },
+      {
+        "name": "Nantong Zhiyun FC",
+        "id": 6835637,
+        "league": 1,
+        "lat": 32.376639633,
+        "lon": 120.584797218,
+        "stadium": "Rugao Olympic Sports Center Stadium",
+        "aliases": [
+          "南通支云"
+        ]
+      },
+      {
+        "name": "Shaanxi Union",
+        "id": 7623789,
+        "league": 1,
+        "lat": 34.283372351,
+        "lon": 108.768789458,
+        "stadium": "Xi'an International Football Center",
+        "aliases": [
+          "陕西联合"
+        ]
+      },
+      {
+        "name": "Guangxi Hengchen",
+        "id": 7623699,
+        "league": 1,
+        "lat": 22.779663531,
+        "lon": 108.281764984,
+        "stadium": "Guangxi Sports Center Stadium",
+        "aliases": [
+          "广西恒宸"
+        ]
+      },
+      {
+        "name": "Shenzhen Juniors",
+        "id": 7623365,
+        "league": 1,
+        "lat": 22.660525062,
+        "lon": 114.036136343,
+        "stadium": "Longhua Cultural and Sports Centre Stadium",
+        "aliases": [
+          "Shenzhen Youth",
+          "深圳青年人"
+        ]
+      },
+      {
+        "name": "Yanbian Longding",
+        "id": 7282988,
+        "league": 1,
+        "lat": 42.8885611,
+        "lon": 129.414313,
+        "stadium": "Yanji Nationwide Fitness Centre Stadium",
+        "aliases": [
+          "延边龙鼎"
+        ]
+      },
+      {
+        "name": "Wuxi Wugo",
+        "id": 7283246,
+        "league": 1,
+        "lat": 31.546222027,
+        "lon": 120.263403352,
+        "stadium": "Wuxi Sports Center",
+        "aliases": [
+          "无锡吴钩"
+        ]
+      },
+      {
+        "name": "Shijiazhuang Gongfu",
+        "id": 7282924,
+        "league": 1,
+        "lat": 38.041247146,
+        "lon": 114.529144764,
+        "stadium": "Yutong International Sports Center",
+        "aliases": [
+          "石家庄功夫"
+        ]
+      },
+      {
+        "name": "Changchun Yatai",
+        "id": 6006401,
+        "league": 1,
+        "lat": 43.990959407,
+        "lon": 125.410646192,
+        "stadium": "Changchun Olympic Park Stadium",
+        "aliases": [
+          "长春亚泰"
+        ]
+      },
+      {
+        "name": "Ningbo Professional",
+        "id": 6585867,
+        "league": 1,
+        "lat": 30.180143015,
+        "lon": 121.266981011,
+        "stadium": "Cixi Sports Center Stadium",
+        "aliases": [
+          "宁波",
+          "Ningbo",
+          "Ningbo FC",
+          "宁波队"
+        ]
+      },
+      {
+        "name": "Dalian K'un City",
+        "id": 7617860,
+        "league": 1,
+        "lat": 38.868787022,
+        "lon": 121.520409798,
+        "stadium": "Dalian Maritime University Stadium",
+        "aliases": [
+          "大连鲲城"
+        ]
+      },
+      {
+        "name": "Nanjing City FC",
+        "id": 7242218,
+        "league": 1,
+        "lat": 32.051812997,
+        "lon": 118.660573039,
+        "stadium": "Youth Olympic Sports Park",
+        "aliases": [
+          "南京城市"
+        ]
+      },
+      {
+        "name": "Suzhou Dongwu",
+        "id": 6585797,
+        "league": 1,
+        "lat": 31.386192259,
+        "lon": 120.905152187,
+        "stadium": "Kunshan Sports Center Stadium",
+        "aliases": [
+          "苏州东吴"
+        ]
+      },
+      {
+        "name": "Dingnan United",
+        "id": 6737057,
+        "league": 1,
+        "lat": 24.78,
+        "lon": 115.03,
+        "stadium": "Dingnan Football Youth Training Centre",
+        "aliases": [
+          "Dingnan Ganlian",
+          "定南赣联"
+        ]
+      },
+      {
+        "name": "Meizhou Hakka",
+        "id": 6585808,
+        "league": 1,
+        "lat": 23.914603074,
+        "lon": 115.765334188,
+        "stadium": "Wuhua Olympic Sports Center Huitang Stadium",
+        "aliases": [
+          "梅州客家"
+        ]
+      },
+      {
+        "name": "Foshan Nanshi",
+        "id": 7282989,
+        "league": 1,
+        "lat": 23.026743174,
+        "lon": 113.746453385,
+        "stadium": "Dongguan Sports Center Stadium",
+        "aliases": [
+          "佛山南狮"
+        ]
+      },
+      {
+        "name": "Qingdao Red Lions",
+        "id": 5000000,
+        "league": 2,
+        "lat": 36.06,
+        "lon": 120.35,
+        "stadium": "Qingdao Tiantai Stadium",
+        "aliases": [
+          "青岛红狮"
+        ]
+      },
+      {
+        "name": "Shenzhen 2028",
+        "id": 5000001,
+        "league": 2,
+        "lat": 22.67,
+        "lon": 113.92,
+        "stadium": "Shenzhen Youth Football Training Base Centre Stadium",
+        "aliases": [
+          "深圳二零二八"
+        ]
+      },
+      {
+        "name": "Chengdu Rongcheng B",
+        "id": 5000002,
+        "league": 2,
+        "lat": 30.57,
+        "lon": 103.92,
+        "stadium": "Shuangliu Sports Centre",
+        "aliases": [
+          "成都蓉城B队",
+          "成都蓉城B"
+        ]
+      },
+      {
+        "name": "Guizhou Guiyang Athletic",
+        "id": 5000003,
+        "league": 2,
+        "lat": 26.61,
+        "lon": 106.63,
+        "stadium": "Guiyang Olympic Sports Center",
+        "aliases": [
+          "贵州贵阳竞技"
+        ]
+      },
+      {
+        "name": "Nantong Haimen Codion",
+        "id": 5000004,
+        "league": 2,
+        "lat": 31.89,
+        "lon": 121.17,
+        "stadium": "Haimen Sports Centre",
+        "aliases": [
+          "南通海门珂缔缘"
+        ]
+      },
+      {
+        "name": "Shandong Taishan B",
+        "id": 5000005,
+        "league": 2,
+        "lat": 35.12,
+        "lon": 118.39,
+        "stadium": "Linyi Olympic Sports Park (Linyi)",
+        "aliases": [
+          "山东泰山B队",
+          "山东泰山B"
+        ]
+      },
+      {
+        "name": "Changchun Xidu",
+        "id": 5000006,
+        "league": 2,
+        "lat": 43.96,
+        "lon": 125.37,
+        "stadium": "Yatai Training Center Main Stadium",
+        "aliases": [
+          "长春喜都"
+        ]
+      },
+      {
+        "name": "Jiangxi Lushan",
+        "id": 5000007,
+        "league": 2,
+        "lat": 29.67,
+        "lon": 115.66,
+        "stadium": "Ruichang Sports Park Stadium",
+        "aliases": [
+          "江西庐山"
+        ]
+      },
+      {
+        "name": "Hangzhou Linping Wuyue",
+        "id": 5000008,
+        "league": 2,
+        "lat": 30.42,
+        "lon": 120.3,
+        "stadium": "Linping Sports Centre Stadium",
+        "aliases": [
+          "杭州临平吴越"
+        ]
+      },
+      {
+        "name": "Guangzhou Dandelion",
+        "id": 5000009,
+        "league": 2,
+        "lat": 23.38,
+        "lon": 113.21,
+        "stadium": "Huadu Stadium",
+        "aliases": [
+          "广州蒲公英"
+        ]
+      },
+      {
+        "name": "Tai'an Tiankuang",
+        "id": 5000010,
+        "league": 2,
+        "lat": 36.1,
+        "lon": 117.2,
+        "stadium": "Wenhe Sports Park Football Stadium",
+        "aliases": [
+          "泰安天贶"
+        ]
+      },
+      {
+        "name": "Lanzhou Longyuan Athletic",
+        "id": 5000011,
+        "league": 2,
+        "lat": 36.09,
+        "lon": 103.67,
+        "stadium": "Lanzhou Olympic Center Stadium",
+        "aliases": [
+          "兰州陇原竞技"
+        ]
+      },
+      {
+        "name": "Wuhan Three Towns B",
+        "id": 5000012,
+        "league": 2,
+        "lat": 30.62,
+        "lon": 114.27,
+        "stadium": "Hankou Cultural Sports Centre",
+        "aliases": [
+          "武汉三镇B队",
+          "武汉三镇B"
+        ]
+      },
+      {
+        "name": "Shanghai Port B",
+        "id": 5000013,
+        "league": 2,
+        "lat": 30.89,
+        "lon": 121.79,
+        "stadium": "Lingang Football Complex Sports Center",
+        "aliases": [
+          "上海海港B队",
+          "上海海港B"
+        ]
+      },
+      {
+        "name": "Shanxi Chongde Ronghai",
+        "id": 5000014,
+        "league": 2,
+        "lat": 37.83,
+        "lon": 112.55,
+        "stadium": "Taiyuan University Football Field",
+        "aliases": [
+          "山西崇德荣海"
+        ]
+      },
+      {
+        "name": "Wenzhou",
+        "id": 5000015,
+        "league": 2,
+        "lat": 28,
+        "lon": 120.68,
+        "stadium": "Wenzhou Sports Centre",
+        "aliases": [
+          "温州"
+        ]
+      },
+      {
+        "name": "Beijing IT",
+        "id": 5000016,
+        "league": 2,
+        "lat": 39.96,
+        "lon": 116.31,
+        "stadium": "BIT Eastern Athletic Field",
+        "aliases": [
+          "BIT",
+          "Beijing Institute of Technology",
+          "北京理工"
+        ]
+      },
+      {
+        "name": "Ganzhou Ruishi",
+        "id": 5000017,
+        "league": 2,
+        "lat": 25.83,
+        "lon": 114.93,
+        "stadium": "Ganzhou Fitness Center",
+        "aliases": [
+          "赣州瑞狮"
+        ]
+      },
+      {
+        "name": "Guangdong Mingtu",
+        "id": 5000018,
+        "league": 2,
+        "lat": 23.13,
+        "lon": 113.28,
+        "stadium": "Guangdong Provincial People's Stadium",
+        "aliases": [
+          "广东铭途"
+        ]
+      },
+      {
+        "name": "Xiamen Feilu",
+        "id": 5000019,
+        "league": 2,
+        "lat": 24.49,
+        "lon": 118.04,
+        "stadium": "Haicang District Sports Center StadiumXiamen Sports Center Stadium",
+        "aliases": [
+          "Xiamen 1026",
+          "厦门飞鹭"
+        ]
+      },
+      {
+        "name": "Shanghai Second",
+        "id": 5000020,
+        "league": 2,
+        "lat": 30.89,
+        "lon": 121.79,
+        "stadium": "Lingang Football Complex Sports Center",
+        "aliases": [
+          "Shanghai Saigengda",
+          "上海赛更达"
+        ]
+      },
+      {
+        "name": "Dalian Kewei",
+        "id": 5000021,
+        "league": 2,
+        "lat": 38.91,
+        "lon": 121.68,
+        "stadium": "Dalian Football Youth Training Center",
+        "aliases": [
+          "大连可为"
+        ]
+      },
+      {
+        "name": "Dalian Yingbo B",
+        "id": 5000022,
+        "league": 2,
+        "lat": 39.36,
+        "lon": 121.76,
+        "stadium": "Puwan New District Stadium",
+        "aliases": [
+          "大连英博B队",
+          "大连英博B"
+        ]
+      },
+      {
+        "name": "Hubei Istar",
+        "id": 5000023,
+        "league": 2,
+        "lat": 30.46,
+        "lon": 114.45,
+        "stadium": "Hubei Sports Bureau Football Administration Center Football Field",
+        "aliases": [
+          "Hubei Youth Star",
+          "湖北青年星"
+        ]
+      }
+    ]
   }
 }

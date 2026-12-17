@@ -16,7 +16,7 @@ export function normalize(name: string) {
       /\b(fc|afc|cf|sc|ac|as|cd|sv|vfl|vfb|tsg|rc|us|aj|tsv|spvgg)\b/g,
       '',
     )
-    .replace(/[^a-z0-9]/g, '')
+    .replace(/[^a-z0-9\u3400-\u9fff]/g, '')
 }
 const aliases: Record<string, string> = {
   Galatasaray: 'gs|gala|galatasaray sk',
