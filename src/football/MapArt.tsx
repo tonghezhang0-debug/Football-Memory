@@ -159,6 +159,13 @@ export function MapArt({
               <div
                 key={token}
                 className="spirit"
+                style={
+                  {
+                    // Evenly spread rapid clicks without changing in-flight paths.
+                    '--drift':
+                      Math.round((((token * 0.618034) % 1) - 0.5) * 116) + 'px',
+                  } as React.CSSProperties
+                }
                 onAnimationEnd={(e) => {
                   if (e.target === e.currentTarget) finish?.(c.id, token)
                 }}
