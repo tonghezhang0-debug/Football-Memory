@@ -112,16 +112,24 @@ const FootballMap = forwardRef<MapHandle, MapProps>(function FootballMap(
   ref,
 ) {
   const { container, map: live } = useOpenFreeMap(clubs)
-  const [active, setActive] = useState<number[]>([])
+  const [active, setActive] = useState(new Map<number, number>())
   const [view, setView] = useState<View>()
   const map = useRef<HTMLDivElement>(null)
 
   const drag = useRef<{ x: number; y: number }>()
-  const timers = useRef(new Set<number>())
-  useEffect(() => {
-    const pending = timers.current
-    return () => pending.forEach(clearTimeout)
-  }, [])
+  const sequence = useRef(0)
+  function emitBadge(id: number) {
+    const token = ++sequence.current
+    setActive((previous) => new Map(previous).set(id, token))
+  }
+  function finishBadge(id: number, token: number) {
+    setActive((previous) => {
+      if (previous.get(id) !== token) return previous
+      const next = new Map(previous)
+      next.delete(id)
+      return next
+    })
+  }
   function overview() {
     const el = map.current!
     const reserve = el.clientWidth < 650 ? 165 : 190
@@ -221,13 +229,7 @@ const FootballMap = forwardRef<MapHandle, MapProps>(function FootballMap(
       if (!c) return
       locate(c, !guess)
       setHoveredId(id)
-      if (!guess) return
-      setActive((ids) => [...ids, id])
-      const timer = window.setTimeout(() => {
-        setActive((ids) => ids.filter((v) => v !== id))
-        timers.current.delete(timer)
-      }, 2200)
-      timers.current.add(timer)
+      if (guess) emitBadge(id)
     },
   }))
   return (
@@ -265,6 +267,8 @@ const FootballMap = forwardRef<MapHandle, MapProps>(function FootballMap(
             view={view}
             found={found}
             active={active}
+            replay={emitBadge}
+            finish={finishBadge}
             hideLabels={hideLabels}
             highlight={hoveredId ?? undefined}
             hover={(id) => setHoveredId(id ?? null)}

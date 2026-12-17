@@ -58,7 +58,9 @@ export function MapArt({
   clubs,
   view,
   found = [],
-  active = [],
+  active,
+  replay,
+  finish,
   highlight,
   hover,
   hideLabels,
@@ -69,7 +71,9 @@ export function MapArt({
   clubs: Club[]
   view: View
   found?: number[]
-  active?: number[]
+  active?: Map<number, number>
+  replay?: (id: number) => void
+  finish?: (id: number, token: number) => void
   highlight?: number
   hideLabels?: boolean
   hover?: (id?: number) => void
@@ -117,6 +121,7 @@ export function MapArt({
         />
       )}
       {points.map(({ x: px, y: py, club: c }) => {
+        const token = active?.get(c.id)
         const done = found.includes(c.id),
           selected = highlight === c.id
         return (
@@ -129,14 +134,35 @@ export function MapArt({
               left: live ? undefined : px - x * scale,
               top: live ? undefined : py - y * scale,
               color: colors[c.league],
-              zIndex: active.includes(c.id) ? 5 : selected ? 4 : done ? 2 : 1,
+              zIndex: token !== undefined ? 5 : selected ? 4 : done ? 2 : 1,
             }}
+            role={done ? 'button' : undefined}
+            tabIndex={done ? 0 : undefined}
+            aria-label={done ? 'Replay ' + c.name + ' crest' : undefined}
+            onPointerDown={done ? (e) => e.stopPropagation() : undefined}
+            onClick={done ? () => replay?.(c.id) : undefined}
+            onKeyDown={
+              done
+                ? (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault()
+                      replay?.(c.id)
+                    }
+                  }
+                : undefined
+            }
             onMouseEnter={() => done && hover?.(c.id)}
             onMouseLeave={() => hover?.()}
           >
             {done && !hideLabels && <span className="pinLabel">{c.name}</span>}
-            {active.includes(c.id) && (
-              <div className="spirit">
+            {token !== undefined && (
+              <div
+                key={token}
+                className="spirit"
+                onAnimationEnd={(e) => {
+                  if (e.target === e.currentTarget) finish?.(c.id, token)
+                }}
+              >
                 <Image
                   unoptimized
                   loading="eager"
