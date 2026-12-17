@@ -1,15 +1,64 @@
 'use client'
 
-import { countries } from '@/football/game'
+import { countries, Country, saveKey } from '@/football/game'
 import data from '@/football/clubs.json'
 import { Preview } from '@/football/MapArt'
 import '@/football/football.css'
 import { Transition } from '@headlessui/react'
 import Fuse from 'fuse.js'
-import { useMemo, useState } from 'react'
+import { useMemo, useState, useSyncExternalStore } from 'react'
 import CityCard from './CityCard'
 
+function subscribe(refresh: () => void) {
+  window.addEventListener('storage', refresh)
+  window.addEventListener('pageshow', refresh)
+  return () => {
+    window.removeEventListener('storage', refresh)
+    window.removeEventListener('pageshow', refresh)
+  }
+}
+
+function CountryProgress({ country }: { country: Country }) {
+  const clubs = data[country].clubs
+  const count = useSyncExternalStore(
+    subscribe,
+    () => {
+      try {
+        const saved = JSON.parse(localStorage.getItem(saveKey(country)) ?? '[]')
+        const ids = new Set(Array.isArray(saved) ? saved : [])
+        return clubs.filter((club) => ids.has(club.id)).length
+      } catch {
+        return 0
+      }
+    },
+    () => null,
+  )
+  const percent = (((count ?? 0) / clubs.length) * 100).toFixed(1)
+  return (
+    <div className="mb-4 mt-1.5 w-52 md:w-40 lg:w-52 xl:w-56">
+      <div className="flex items-baseline justify-between text-sm tabular-nums text-zinc-500 dark:text-zinc-400">
+        <span>
+          {count ?? '–'} / {clubs.length} clubs
+        </span>
+        <span className="font-semibold text-zinc-800 dark:text-zinc-100">
+          {count === null ? '–' : percent + '%'}
+        </span>
+      </div>
+      <div
+        aria-hidden="true"
+        className="mt-1.5 h-1 overflow-hidden rounded-full bg-zinc-200 dark:bg-zinc-700"
+      >
+        <div
+          className="h-full rounded-full bg-teal-500"
+          style={{ width: percent + '%' }}
+        />
+      </div>
+    </div>
+  )
+}
+
 const cities = countries.map((country) => ({
+  country,
   name: data[country].name,
   aliases:
     country === 'turkiye'
@@ -87,6 +136,7 @@ const SearcheableCitiesList = () => {
           >
             <CityCard
               city={city}
+              progress={<CountryProgress country={city.country} />}
               className={i % 2 ? 'rotate-1' : '-rotate-1'}
             />
           </Transition>
